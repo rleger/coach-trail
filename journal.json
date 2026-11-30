@@ -208,9 +208,22 @@
    "mini": true,
    "name": "Entretien",
    "rpe": null,
-   "note": "Fichier Suunto (7 min) : squats 12 kg 2 séries (reps non notées).",
-   "t": 1796070440003,
+   "note": "",
+   "t": 1796070656094,
    "items": [
+    {
+     "ex": "squat",
+     "sets": [
+      {
+       "r": 12,
+       "kg": 12
+      },
+      {
+       "r": 12,
+       "kg": 12
+      }
+     ]
+    },
     {
      "ex": "pompes",
      "sets": [
@@ -358,5 +371,10 @@
    "t": 1796070440003
   }
  },
- "moves": {}
+ "moves": {
+  "w3d4i0": {
+   "d": 2,
+   "t": 1796070656094
+  }
+ }
 }
