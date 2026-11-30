@@ -200,6 +200,45 @@
      "ex": "umwuf16xk"
     }
    ]
+  },
+  "r20261130e": {
+   "id": "r20261130e",
+   "date": "2026-11-30",
+   "tpl": "",
+   "mini": true,
+   "name": "Entretien",
+   "rpe": null,
+   "note": "Fichier Suunto (7 min) : squats 12 kg 2 séries (reps non notées).",
+   "t": 1796070440003,
+   "items": [
+    {
+     "ex": "pompes",
+     "sets": [
+      {
+       "r": 30,
+       "kg": 0
+      }
+     ]
+    },
+    {
+     "ex": "umwuf16xk",
+     "sets": [
+      {
+       "r": 20,
+       "kg": 12
+      }
+     ]
+    },
+    {
+     "ex": "biceps",
+     "sets": [
+      {
+       "r": 20,
+       "kg": 7.5
+      }
+     ]
+    }
+   ]
   }
  },
  "notes": {},
@@ -304,6 +343,19 @@
    "ef": null,
    "note": "8 × ~1' sur le plat à 16,4-17,6 km/h (3:25-3:40/km), FC fin de rép. 170-175, max 178 ; puis 3 efforts en côte (FC 168-176). ZoneSense : 101 min aérobie, 3,8 min anaérobie. Le reste en footing lent avec sa copine.",
    "t": 1795869364086
+  },
+  "r20261130": {
+   "id": "r20261130",
+   "date": "2026-11-30",
+   "title": "Boucle maison Z2",
+   "min": 58,
+   "km": 10.1,
+   "dp": 227,
+   "hr": 142,
+   "gap": "5:32",
+   "ef": 70.9,
+   "note": "FEU VERT. Boucle km 3,2-6 EF 70,9 (repère 71-72), km 6-9 EF 78,7 (repère 76-78, meilleur depuis le 03/11). Découplage 3,5 %. 77 % sous 152.",
+   "t": 1796070440003
   }
  },
  "moves": {}
