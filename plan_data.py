@@ -241,7 +241,6 @@ def place(i, w):
     slots.append((3, 50, 'tapis', 'Tapis Z2 (incliné 5-10 % pour le D+)'))
     slots.append((4, 45 if 4 in work else 75, 'tapis' if (4 in work and winter) else 'z2', 'Tapis Z2' if (4 in work and winter) else 'Footing Z2'))
     slots.append((6, 75, 'z2', 'Footing Z2'))
-    slots.append((2, 40, 'tapis', 'Tapis facile (matin)'))
     if 0 in work and ph not in ('AFF', 'AFF2', 'RACE1', 'RACE2', 'RECUP'): slots.append((0, 35, 'tapis', 'Tapis facile (tard, si besoin de volume)'))
     free = []
     for d, cap, k, lab in slots:
