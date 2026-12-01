@@ -24,6 +24,14 @@
   "w2d5i0": {
    "v": true,
    "t": 1795869364086
+  },
+  "w3d1i0": {
+   "v": true,
+   "t": 1796117494514
+  },
+  "w3d1i1": {
+   "v": true,
+   "t": 1796117494514
   }
  },
  "renfo": {
@@ -369,6 +377,19 @@
    "ef": 70.9,
    "note": "FEU VERT. Boucle km 3,2-6 EF 70,9 (repère 71-72), km 6-9 EF 78,7 (repère 76-78, meilleur depuis le 03/11). Découplage 3,5 %. 77 % sous 152.",
    "t": 1796070440003
+  },
+  "r20261201": {
+   "id": "r20261201",
+   "date": "2026-12-01",
+   "title": "Côtes 8 × 1'",
+   "min": 53,
+   "km": 7.3,
+   "dp": 352,
+   "hr": 146,
+   "gap": "6:16",
+   "ef": null,
+   "note": "Même côte à chaque fois, pente 19-20 % (baro + GPS). 24-27 m de D+ par rép., VAM 1450-1650 m/h, FC fin 165-173, max 175. Aucune baisse : la 8e est la meilleure.",
+   "t": 1796117494514
   }
  },
  "moves": {
