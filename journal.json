@@ -390,6 +390,19 @@
    "ef": null,
    "note": "Même côte à chaque fois, pente 19-20 % (baro + GPS). 24-27 m de D+ par rép., VAM 1450-1650 m/h, FC fin 165-173, max 175. Aucune baisse : la 8e est la meilleure.",
    "t": 1796117494514
+  },
+  "r20261205": {
+   "id": "r20261205",
+   "date": "2026-12-05",
+   "title": "Footing plat Copenhague",
+   "min": 64,
+   "km": 11.3,
+   "dp": 37,
+   "hr": 139,
+   "gap": "5:39",
+   "ef": 76.4,
+   "note": "Fin de rhume, VFC 39 le matin. 95 % sous 152, découplage 0,4 %. EF plat 76,4 (10/11 : 78,6 ; 15/11 : 75,4). Sans ceinture (pas de ZoneSense).",
+   "t": 1796473121264
   }
  },
  "moves": {
