@@ -32,6 +32,14 @@
   "w3d1i1": {
    "v": true,
    "t": 1796117494514
+  },
+  "w4d1i0": {
+   "v": true,
+   "t": 1796750546342
+  },
+  "w4d1i1": {
+   "v": true,
+   "t": 1796750546342
   }
  },
  "renfo": {
@@ -476,6 +484,19 @@
    "ef": 76.4,
    "note": "Fin de rhume, VFC 39 le matin. 95 % sous 152, découplage 0,4 %. EF plat 76,4 (10/11 : 78,6 ; 15/11 : 75,4). Sans ceinture (pas de ZoneSense).",
    "t": 1796473121264
+  },
+  "r20261208": {
+   "id": "r20261208",
+   "date": "2026-12-08",
+   "title": "Boucle maison après le repas",
+   "min": 60,
+   "km": 10.0,
+   "dp": 230,
+   "hr": 150,
+   "gap": "5:46",
+   "ef": 67.5,
+   "note": "Après manger, fin de rhume. Boucle km 3,2-6 EF 67,5, km 6-9 EF 70,3 : FC gonflée par la digestion, comparaison faussée. Découplage 2,0 %. Sans ceinture.",
+   "t": 1796750546342
   }
  },
  "moves": {
