@@ -341,6 +341,82 @@
      "ex": "mol1"
     }
    ]
+  },
+  "r20261201f": {
+   "id": "r20261201f",
+   "date": "2026-12-01",
+   "tpl": "A",
+   "mini": false,
+   "name": "Force jambes",
+   "rpe": null,
+   "note": "Repris du titre Suunto (pas synchronisé depuis l'app).",
+   "t": 1796750572957,
+   "items": [
+    {
+     "ex": "fb",
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ]
+    },
+    {
+     "ex": "sdt",
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ]
+    },
+    {
+     "ex": "stepup",
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ]
+    },
+    {
+     "ex": "mol1",
+     "sets": [
+      {
+       "r": 10,
+       "kg": 12
+      },
+      {
+       "r": 10,
+       "kg": 12
+      }
+     ]
+    }
+   ]
   }
  },
  "notes": {},
