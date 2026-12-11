@@ -1,1 +1,812 @@
-{"v":1,"done":{"w1k2":{"v":false,"t":1794601165886},"w1d0i0":{"v":true,"t":1794852324763},"w2d1i0":{"v":true,"t":1795515912210},"w2d1i1":{"v":true,"t":1795517240194},"w2d4i0":{"v":true,"t":1795858793733},"w2d5i0":{"v":true,"t":1795869364086},"w3d1i0":{"v":true,"t":1796117494514},"w3d1i1":{"v":true,"t":1796117494514},"w4d1i0":{"v":true,"t":1796750546342},"w4d1i1":{"v":true,"t":1796750546342},"w4d5i0":{"v":true,"t":1796994983143},"w4d3i1":{"v":true,"t":1796994983143}},"renfo":{"rmwfeoi7co7zw":{"id":"rmwfeoi7co7zw","del":true,"t":1794600328749},"rmwfeued0ffy1":{"id":"rmwfeued0ffy1","del":true,"t":1794601093791},"rmwfev48vv7fa":{"id":"rmwfev48vv7fa","del":true,"t":1794601090473},"rmwt36muildk2":{"id":"rmwt36muildk2","date":"2026-11-22","tpl":"","mini":false,"name":"Renfo","rpe":null,"note":"","t":1795427604445,"items":[{"sets":[{"r":12,"kg":12},{"r":12,"kg":12},{"r":12,"kg":12}],"ex":"squat"},{"sets":[{"r":30,"kg":0}],"ex":"pompes"},{"sets":[{"r":15,"kg":12},{"r":15,"kg":12}],"ex":"mol1"},{"sets":[{"r":20,"kg":7.5},{"r":20,"kg":7.5}],"ex":"biceps"},{"sets":[{"r":60,"kg":0}],"ex":"gainage"}]},"rmwueyon3npt9":{"id":"rmwueyon3npt9","date":"2026-11-24","tpl":"A","mini":false,"name":"Force jambes","rpe":null,"note":"","t":1795508025261,"items":[{"sets":[{"r":15,"kg":12},{"r":15,"kg":12}],"ex":"mol1"},{"sets":[{"r":30,"kg":0}],"ex":"pompes"},{"sets":[{"r":20,"kg":7.5},{"r":20,"kg":7.5}],"ex":"biceps"},{"sets":[{"r":60,"kg":0}],"ex":"gainage"},{"sets":[{"r":15,"kg":12},{"r":15,"kg":12},{"r":15,"kg":12}],"ex":"squat"},{"sets":[{"r":20,"kg":12},{"r":20,"kg":12}],"ex":"umwuf16xk"}]},"r20261130e":{"id":"r20261130e","date":"2026-11-30","tpl":"","mini":true,"name":"Entretien","rpe":null,"note":"","t":1796070656094,"items":[{"ex":"squat","sets":[{"r":12,"kg":12},{"r":12,"kg":12}]},{"ex":"pompes","sets":[{"r":30,"kg":0}]},{"ex":"umwuf16xk","sets":[{"r":20,"kg":12}]},{"ex":"biceps","sets":[{"r":20,"kg":7.5}]}]},"rmx4f8ku1vhai":{"id":"rmx4f8ku1vhai","date":"2026-12-01","tpl":"A","mini":false,"name":"Force jambes","rpe":null,"note":"","t":1796112925028,"items":[{"sets":[{"r":6,"kg":12},{"r":6,"kg":12},{"r":6,"kg":12}],"ex":"fb"},{"sets":[{"r":6,"kg":12},{"r":6,"kg":12},{"r":6,"kg":12}],"ex":"sdt"},{"sets":[{"r":6,"kg":12},{"r":6,"kg":12},{"r":6,"kg":12}],"ex":"stepup"},{"sets":[{"r":10,"kg":12},{"r":10,"kg":12}],"ex":"mol1"},{"sets":[{"r":20,"kg":0}],"ex":"pompes"},{"sets":[{"r":12,"kg":12},{"r":12,"kg":12},{"r":12,"kg":12}],"ex":"squat"}]},"rmxeyqzaxwfzv":{"id":"rmxeyqzaxwfzv","date":"2026-12-08","tpl":"","mini":false,"name":"Renfo","rpe":null,"note":"","t":1796750365401,"items":[{"sets":[{"r":15,"kg":12},{"r":15,"kg":12},{"r":15,"kg":12}],"ex":"squat"},{"sets":[{"r":30,"kg":0}],"ex":"pompes"},{"sets":[{"r":15,"kg":12},{"r":15,"kg":12}],"ex":"mol1"},{"sets":[{"r":60,"kg":0}],"ex":"gainage"},{"sets":[{"r":15,"kg":12},{"r":15,"kg":12}],"ex":"mol1"}]},"r20261201f":{"id":"r20261201f","date":"2026-12-01","tpl":"A","mini":false,"name":"Force jambes","rpe":null,"note":"Repris du titre Suunto (pas synchronisé depuis l'app).","t":1796750572957,"items":[{"ex":"fb","sets":[{"r":6,"kg":12},{"r":6,"kg":12},{"r":6,"kg":12}]},{"ex":"sdt","sets":[{"r":6,"kg":12},{"r":6,"kg":12},{"r":6,"kg":12}]},{"ex":"stepup","sets":[{"r":6,"kg":12},{"r":6,"kg":12},{"r":6,"kg":12}]},{"ex":"mol1","sets":[{"r":10,"kg":12},{"r":10,"kg":12}]}]},"rmxitnp4v2ryt":{"id":"rmxitnp4v2ryt","date":"2026-12-11","tpl":"","mini":false,"name":"Renfo","rpe":null,"note":"","t":1796983797546,"items":[{"sets":[{"r":15,"kg":15},{"r":15,"kg":15},{"r":15,"kg":15}],"ex":"squat"},{"sets":[{"r":5,"kg":15},{"r":5,"kg":15}],"ex":"fb"},{"sets":[{"r":30,"kg":0}],"ex":"pompes"},{"sets":[{"r":20,"kg":7.5},{"r":10,"kg":7.5}],"ex":"biceps"},{"sets":[{"r":10,"kg":12},{"r":10,"kg":12}],"ex":"sdt"},{"sets":[{"r":10,"kg":7.5},{"r":10,"kg":7.5}],"ex":"umxitqyxm"}]}},"notes":{},"exos":{"umwuf16xk":{"id":"umwuf16xk","name":"Tirage menton","short":"Tirage menton","unit":"reps","t":1795507880024},"umxitqyxm":{"id":"umxitqyxm","name":"Soulevé épaules bras tendus","short":"Soulevé épaul.","unit":"reps","t":1796983785562}},"tpls":{},"runs":{"r20261115":{"id":"r20261115","date":"2026-11-15","title":"Footing plat (hors Besançon)","min":55,"km":10.1,"dp":54,"hr":146,"gap":"5:26","ef":75.4,"note":"Z2 sous SV1 hypothétique (87 % sous 152). Découplage 3,5 %. Pas de ZoneSense (pas la ceinture ?). Plat : FC +5 vs le 10/11 à même GAP.","t":1794815241104},"r20261116":{"id":"r20261116","date":"2026-11-16","title":"Boucle maison Z2","min":60,"km":10.1,"dp":226,"hr":145,"gap":"5:39","ef":71.6,"note":"Remplace la piste Z2. 80 % sous 152. Boucle km 3,2-6 EF 71,6 (repère 71-72), km 6-9 EF 73,1 (repère 76-78). Découplage 6,1 %. Pas de ZoneSense.","t":1794852324763},"r20261117":{"id":"r20261117","date":"2026-11-17","title":"Boucle maison Z2 (après le boulot)","min":61,"km":10.1,"dp":219,"hr":150,"gap":"5:49","ef":65.7,"note":"FEU ROUGE. Boucle km 3,2-6 EF 65,7 (alerte sous 69), km 6-9 EF 71,0. Ceinture : ZoneSense 49 min aérobie, 2 min anaérobie. Peu de sommeil, FC diurne min 59 (moy. 54), récup Suunto 35 %.","t":1794932617596},"r20261122":{"id":"r20261122","date":"2026-11-22","title":"Tapis 5 % (arrêté)","min":10,"km":1.7,"dp":0,"hr":119,"gap":"4:17 équiv. plat","ef":null,"note":"10,8 km/h à 5 % = environ 4:17/km sur le plat, proche du seuil. FC 158-164 après 5 min (début de mesure faussé, pas de ceinture). Arrêté : pas envie.","t":1795341647597},"r20261124":{"id":"r20261124","date":"2026-11-24","title":"Sortie 12 km avec montée appuyée","min":72,"km":12,"dp":324,"hr":153,"gap":"5:34","ef":null,"note":"Qualité de la semaine, au feeling dans les côtes. ZoneSense : 57 min aérobie, 4,6 min anaérobie, 0 VO2max. FC 160-179 sur ~20 min de montée (km 7,7 à 10,3). Plat : 10,2 km/h à FC 145. Renfo de 12 min avant.","t":1795516099476},"r20261127":{"id":"r20261127","date":"2026-11-27","title":"Boucle maison Z2","min":59,"km":10.1,"dp":230,"hr":154,"gap":"5:35","ef":66.3,"note":"FEU ORANGE. Boucle km 3,2-6 EF 66,3 (alerte sous 69), km 6-9 EF 71,8. FC 151-161 sur du Z2. ZoneSense : 47 min aérobie, 2,4 min anaérobie. FC absente les 2 premiers km (capteur).","t":1795858793733},"r20261128":{"id":"r20261128","date":"2026-11-28","title":"Footing à deux + fartlek","min":112,"km":16.4,"dp":286,"hr":145,"gap":"6:40","ef":null,"note":"8 × ~1' sur le plat à 16,4-17,6 km/h (3:25-3:40/km), FC fin de rép. 170-175, max 178 ; puis 3 efforts en côte (FC 168-176). ZoneSense : 101 min aérobie, 3,8 min anaérobie. Le reste en footing lent avec sa copine.","t":1795869364086},"r20261130":{"id":"r20261130","date":"2026-11-30","title":"Boucle maison Z2","min":58,"km":10.1,"dp":227,"hr":142,"gap":"5:32","ef":70.9,"note":"FEU VERT. Boucle km 3,2-6 EF 70,9 (repère 71-72), km 6-9 EF 78,7 (repère 76-78, meilleur depuis le 03/11). Découplage 3,5 %. 77 % sous 152.","t":1796070440003},"r20261201":{"id":"r20261201","date":"2026-12-01","title":"Côtes 8 × 1'","min":53,"km":7.3,"dp":352,"hr":146,"gap":"6:16","ef":null,"note":"Même côte à chaque fois, pente 19-20 % (baro + GPS). 24-27 m de D+ par rép., VAM 1450-1650 m/h, FC fin 165-173, max 175. Aucune baisse : la 8e est la meilleure.","t":1796117494514},"r20261205":{"id":"r20261205","date":"2026-12-05","title":"Footing plat Copenhague","min":64,"km":11.3,"dp":37,"hr":139,"gap":"5:39","ef":76.4,"note":"Fin de rhume, VFC 39 le matin. 95 % sous 152, découplage 0,4 %. EF plat 76,4 (10/11 : 78,6 ; 15/11 : 75,4). Sans ceinture (pas de ZoneSense).","t":1796473121264},"r20261208":{"id":"r20261208","date":"2026-12-08","title":"Boucle maison après le repas","min":60,"km":10,"dp":230,"hr":150,"gap":"5:46","ef":67.5,"note":"Après manger, fin de rhume. Boucle km 3,2-6 EF 67,5, km 6-9 EF 70,3 : FC gonflée par la digestion, comparaison faussée. Découplage 2,0 %. Sans ceinture.","t":1796750546342},"r20261211":{"id":"r20261211","date":"2026-12-11","title":"Sortie vallonnée 1h23 après renfo","min":83,"km":13.9,"dp":352,"hr":157,"gap":"5:44","ef":67.8,"note":"Hors boucle maison (460 m, descente à 250 m, remontée). Renfo jambes le matin. FC trop haute à allure facile : plat GAP 5:45 à FC 154 (EF plat 67,8 contre 76,4 le 05/12 et 78,6 le 10/11), descente km 4-6 à FC 149-155. Remontée finale +180 m à FC 169, max 181. Zones labo : 82 % Z3 ; avec SV1 152 : 61 % au-dessus. Ceinture, ZoneSense sans contraste (même valeur en descente et en montée), inexploitable. Comptée comme la SL de la semaine.","t":1796994983143}},"moves":{"w3d4i0":{"del":true,"t":1796111278087}}}
+{
+ "v": 1,
+ "done": {
+  "w1k2": {
+   "v": false,
+   "t": 1794601165886
+  },
+  "w1d0i0": {
+   "v": true,
+   "t": 1794852324763
+  },
+  "w2d1i0": {
+   "v": true,
+   "t": 1795515912210
+  },
+  "w2d1i1": {
+   "v": true,
+   "t": 1795517240194
+  },
+  "w2d4i0": {
+   "v": true,
+   "t": 1795858793733
+  },
+  "w2d5i0": {
+   "v": true,
+   "t": 1795869364086
+  },
+  "w3d1i0": {
+   "v": true,
+   "t": 1796117494514
+  },
+  "w3d1i1": {
+   "v": true,
+   "t": 1796117494514
+  },
+  "w4d1i0": {
+   "v": true,
+   "t": 1796750546342
+  },
+  "w4d1i1": {
+   "v": true,
+   "t": 1796750546342
+  },
+  "w4d5i0": {
+   "v": true,
+   "t": 1796994983143
+  },
+  "w4d3i1": {
+   "v": true,
+   "t": 1796994983143
+  },
+  "mat_halt": {
+   "v": true,
+   "t": 1796997018307
+  },
+  "mat_box": {
+   "v": true,
+   "t": 1796997019500
+  }
+ },
+ "renfo": {
+  "rmwfeoi7co7zw": {
+   "id": "rmwfeoi7co7zw",
+   "del": true,
+   "t": 1794600328749
+  },
+  "rmwfeued0ffy1": {
+   "id": "rmwfeued0ffy1",
+   "del": true,
+   "t": 1794601093791
+  },
+  "rmwfev48vv7fa": {
+   "id": "rmwfev48vv7fa",
+   "del": true,
+   "t": 1794601090473
+  },
+  "rmwt36muildk2": {
+   "id": "rmwt36muildk2",
+   "date": "2026-11-22",
+   "tpl": "",
+   "mini": false,
+   "name": "Renfo",
+   "rpe": null,
+   "note": "",
+   "t": 1795427604445,
+   "items": [
+    {
+     "sets": [
+      {
+       "r": 12,
+       "kg": 12
+      },
+      {
+       "r": 12,
+       "kg": 12
+      },
+      {
+       "r": 12,
+       "kg": 12
+      }
+     ],
+     "ex": "squat"
+    },
+    {
+     "sets": [
+      {
+       "r": 30,
+       "kg": 0
+      }
+     ],
+     "ex": "pompes"
+    },
+    {
+     "sets": [
+      {
+       "r": 15,
+       "kg": 12
+      },
+      {
+       "r": 15,
+       "kg": 12
+      }
+     ],
+     "ex": "mol1"
+    },
+    {
+     "sets": [
+      {
+       "r": 20,
+       "kg": 7.5
+      },
+      {
+       "r": 20,
+       "kg": 7.5
+      }
+     ],
+     "ex": "biceps"
+    },
+    {
+     "sets": [
+      {
+       "r": 60,
+       "kg": 0
+      }
+     ],
+     "ex": "gainage"
+    }
+   ]
+  },
+  "rmwueyon3npt9": {
+   "id": "rmwueyon3npt9",
+   "date": "2026-11-24",
+   "tpl": "A",
+   "mini": false,
+   "name": "Force jambes",
+   "rpe": null,
+   "note": "",
+   "t": 1795508025261,
+   "items": [
+    {
+     "sets": [
+      {
+       "r": 15,
+       "kg": 12
+      },
+      {
+       "r": 15,
+       "kg": 12
+      }
+     ],
+     "ex": "mol1"
+    },
+    {
+     "sets": [
+      {
+       "r": 30,
+       "kg": 0
+      }
+     ],
+     "ex": "pompes"
+    },
+    {
+     "sets": [
+      {
+       "r": 20,
+       "kg": 7.5
+      },
+      {
+       "r": 20,
+       "kg": 7.5
+      }
+     ],
+     "ex": "biceps"
+    },
+    {
+     "sets": [
+      {
+       "r": 60,
+       "kg": 0
+      }
+     ],
+     "ex": "gainage"
+    },
+    {
+     "sets": [
+      {
+       "r": 15,
+       "kg": 12
+      },
+      {
+       "r": 15,
+       "kg": 12
+      },
+      {
+       "r": 15,
+       "kg": 12
+      }
+     ],
+     "ex": "squat"
+    },
+    {
+     "sets": [
+      {
+       "r": 20,
+       "kg": 12
+      },
+      {
+       "r": 20,
+       "kg": 12
+      }
+     ],
+     "ex": "umwuf16xk"
+    }
+   ]
+  },
+  "r20261130e": {
+   "id": "r20261130e",
+   "date": "2026-11-30",
+   "tpl": "",
+   "mini": true,
+   "name": "Entretien",
+   "rpe": null,
+   "note": "",
+   "t": 1796070656094,
+   "items": [
+    {
+     "ex": "squat",
+     "sets": [
+      {
+       "r": 12,
+       "kg": 12
+      },
+      {
+       "r": 12,
+       "kg": 12
+      }
+     ]
+    },
+    {
+     "ex": "pompes",
+     "sets": [
+      {
+       "r": 30,
+       "kg": 0
+      }
+     ]
+    },
+    {
+     "ex": "umwuf16xk",
+     "sets": [
+      {
+       "r": 20,
+       "kg": 12
+      }
+     ]
+    },
+    {
+     "ex": "biceps",
+     "sets": [
+      {
+       "r": 20,
+       "kg": 7.5
+      }
+     ]
+    }
+   ]
+  },
+  "rmx4f8ku1vhai": {
+   "id": "rmx4f8ku1vhai",
+   "date": "2026-12-01",
+   "tpl": "A",
+   "mini": false,
+   "name": "Force jambes",
+   "rpe": null,
+   "note": "",
+   "t": 1796112925028,
+   "items": [
+    {
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ],
+     "ex": "fb"
+    },
+    {
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ],
+     "ex": "sdt"
+    },
+    {
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ],
+     "ex": "stepup"
+    },
+    {
+     "sets": [
+      {
+       "r": 10,
+       "kg": 12
+      },
+      {
+       "r": 10,
+       "kg": 12
+      }
+     ],
+     "ex": "mol1"
+    },
+    {
+     "sets": [
+      {
+       "r": 20,
+       "kg": 0
+      }
+     ],
+     "ex": "pompes"
+    },
+    {
+     "sets": [
+      {
+       "r": 12,
+       "kg": 12
+      },
+      {
+       "r": 12,
+       "kg": 12
+      },
+      {
+       "r": 12,
+       "kg": 12
+      }
+     ],
+     "ex": "squat"
+    }
+   ]
+  },
+  "rmxeyqzaxwfzv": {
+   "id": "rmxeyqzaxwfzv",
+   "date": "2026-12-08",
+   "tpl": "",
+   "mini": false,
+   "name": "Renfo",
+   "rpe": null,
+   "note": "",
+   "t": 1796750365401,
+   "items": [
+    {
+     "sets": [
+      {
+       "r": 15,
+       "kg": 12
+      },
+      {
+       "r": 15,
+       "kg": 12
+      },
+      {
+       "r": 15,
+       "kg": 12
+      }
+     ],
+     "ex": "squat"
+    },
+    {
+     "sets": [
+      {
+       "r": 30,
+       "kg": 0
+      }
+     ],
+     "ex": "pompes"
+    },
+    {
+     "sets": [
+      {
+       "r": 15,
+       "kg": 12
+      },
+      {
+       "r": 15,
+       "kg": 12
+      }
+     ],
+     "ex": "mol1"
+    },
+    {
+     "sets": [
+      {
+       "r": 60,
+       "kg": 0
+      }
+     ],
+     "ex": "gainage"
+    },
+    {
+     "sets": [
+      {
+       "r": 15,
+       "kg": 12
+      },
+      {
+       "r": 15,
+       "kg": 12
+      }
+     ],
+     "ex": "mol1"
+    }
+   ]
+  },
+  "r20261201f": {
+   "id": "r20261201f",
+   "date": "2026-12-01",
+   "tpl": "A",
+   "mini": false,
+   "name": "Force jambes",
+   "rpe": null,
+   "note": "Repris du titre Suunto (pas synchronisé depuis l'app).",
+   "t": 1796750572957,
+   "items": [
+    {
+     "ex": "fb",
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ]
+    },
+    {
+     "ex": "sdt",
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ]
+    },
+    {
+     "ex": "stepup",
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ]
+    },
+    {
+     "ex": "mol1",
+     "sets": [
+      {
+       "r": 10,
+       "kg": 12
+      },
+      {
+       "r": 10,
+       "kg": 12
+      }
+     ]
+    }
+   ]
+  },
+  "rmxitnp4v2ryt": {
+   "id": "rmxitnp4v2ryt",
+   "date": "2026-12-11",
+   "tpl": "",
+   "mini": false,
+   "name": "Renfo",
+   "rpe": null,
+   "note": "",
+   "t": 1796983797546,
+   "items": [
+    {
+     "sets": [
+      {
+       "r": 15,
+       "kg": 15
+      },
+      {
+       "r": 15,
+       "kg": 15
+      },
+      {
+       "r": 15,
+       "kg": 15
+      }
+     ],
+     "ex": "squat"
+    },
+    {
+     "sets": [
+      {
+       "r": 5,
+       "kg": 15
+      },
+      {
+       "r": 5,
+       "kg": 15
+      }
+     ],
+     "ex": "fb"
+    },
+    {
+     "sets": [
+      {
+       "r": 30,
+       "kg": 0
+      }
+     ],
+     "ex": "pompes"
+    },
+    {
+     "sets": [
+      {
+       "r": 20,
+       "kg": 7.5
+      },
+      {
+       "r": 10,
+       "kg": 7.5
+      }
+     ],
+     "ex": "biceps"
+    },
+    {
+     "sets": [
+      {
+       "r": 10,
+       "kg": 12
+      },
+      {
+       "r": 10,
+       "kg": 12
+      }
+     ],
+     "ex": "sdt"
+    },
+    {
+     "sets": [
+      {
+       "r": 10,
+       "kg": 7.5
+      },
+      {
+       "r": 10,
+       "kg": 7.5
+      }
+     ],
+     "ex": "umxitqyxm"
+    }
+   ]
+  }
+ },
+ "notes": {},
+ "exos": {
+  "umwuf16xk": {
+   "id": "umwuf16xk",
+   "name": "Tirage menton",
+   "short": "Tirage menton",
+   "unit": "reps",
+   "t": 1795507880024
+  },
+  "umxitqyxm": {
+   "id": "umxitqyxm",
+   "name": "Soulevé épaules bras tendus",
+   "short": "Soulevé épaul.",
+   "unit": "reps",
+   "t": 1796983785562
+  }
+ },
+ "tpls": {},
+ "runs": {
+  "r20261115": {
+   "id": "r20261115",
+   "date": "2026-11-15",
+   "title": "Footing plat (hors Besançon)",
+   "min": 55,
+   "km": 10.1,
+   "dp": 54,
+   "hr": 146,
+   "gap": "5:26",
+   "ef": 75.4,
+   "note": "Z2 sous SV1 hypothétique (87 % sous 152). Découplage 3,5 %. Pas de ZoneSense (pas la ceinture ?). Plat : FC +5 vs le 10/11 à même GAP.",
+   "t": 1794815241104
+  },
+  "r20261116": {
+   "id": "r20261116",
+   "date": "2026-11-16",
+   "title": "Boucle maison Z2",
+   "min": 60,
+   "km": 10.1,
+   "dp": 226,
+   "hr": 145,
+   "gap": "5:39",
+   "ef": 71.6,
+   "note": "Remplace la piste Z2. 80 % sous 152. Boucle km 3,2-6 EF 71,6 (repère 71-72), km 6-9 EF 73,1 (repère 76-78). Découplage 6,1 %. Pas de ZoneSense.",
+   "t": 1794852324763
+  },
+  "r20261117": {
+   "id": "r20261117",
+   "date": "2026-11-17",
+   "title": "Boucle maison Z2 (après le boulot)",
+   "min": 61,
+   "km": 10.1,
+   "dp": 219,
+   "hr": 150,
+   "gap": "5:49",
+   "ef": 65.7,
+   "note": "FEU ROUGE. Boucle km 3,2-6 EF 65,7 (alerte sous 69), km 6-9 EF 71,0. Ceinture : ZoneSense 49 min aérobie, 2 min anaérobie. Peu de sommeil, FC diurne min 59 (moy. 54), récup Suunto 35 %.",
+   "t": 1794932617596
+  },
+  "r20261122": {
+   "id": "r20261122",
+   "date": "2026-11-22",
+   "title": "Tapis 5 % (arrêté)",
+   "min": 10,
+   "km": 1.7,
+   "dp": 0,
+   "hr": 119,
+   "gap": "4:17 équiv. plat",
+   "ef": null,
+   "note": "10,8 km/h à 5 % = environ 4:17/km sur le plat, proche du seuil. FC 158-164 après 5 min (début de mesure faussé, pas de ceinture). Arrêté : pas envie.",
+   "t": 1795341647597
+  },
+  "r20261124": {
+   "id": "r20261124",
+   "date": "2026-11-24",
+   "title": "Sortie 12 km avec montée appuyée",
+   "min": 72,
+   "km": 12,
+   "dp": 324,
+   "hr": 153,
+   "gap": "5:34",
+   "ef": null,
+   "note": "Qualité de la semaine, au feeling dans les côtes. ZoneSense : 57 min aérobie, 4,6 min anaérobie, 0 VO2max. FC 160-179 sur ~20 min de montée (km 7,7 à 10,3). Plat : 10,2 km/h à FC 145. Renfo de 12 min avant.",
+   "t": 1795516099476
+  },
+  "r20261127": {
+   "id": "r20261127",
+   "date": "2026-11-27",
+   "title": "Boucle maison Z2",
+   "min": 59,
+   "km": 10.1,
+   "dp": 230,
+   "hr": 154,
+   "gap": "5:35",
+   "ef": 66.3,
+   "note": "FEU ORANGE. Boucle km 3,2-6 EF 66,3 (alerte sous 69), km 6-9 EF 71,8. FC 151-161 sur du Z2. ZoneSense : 47 min aérobie, 2,4 min anaérobie. FC absente les 2 premiers km (capteur).",
+   "t": 1795858793733
+  },
+  "r20261128": {
+   "id": "r20261128",
+   "date": "2026-11-28",
+   "title": "Footing à deux + fartlek",
+   "min": 112,
+   "km": 16.4,
+   "dp": 286,
+   "hr": 145,
+   "gap": "6:40",
+   "ef": null,
+   "note": "8 × ~1' sur le plat à 16,4-17,6 km/h (3:25-3:40/km), FC fin de rép. 170-175, max 178 ; puis 3 efforts en côte (FC 168-176). ZoneSense : 101 min aérobie, 3,8 min anaérobie. Le reste en footing lent avec sa copine.",
+   "t": 1795869364086
+  },
+  "r20261130": {
+   "id": "r20261130",
+   "date": "2026-11-30",
+   "title": "Boucle maison Z2",
+   "min": 58,
+   "km": 10.1,
+   "dp": 227,
+   "hr": 142,
+   "gap": "5:32",
+   "ef": 70.9,
+   "note": "FEU VERT. Boucle km 3,2-6 EF 70,9 (repère 71-72), km 6-9 EF 78,7 (repère 76-78, meilleur depuis le 03/11). Découplage 3,5 %. 77 % sous 152.",
+   "t": 1796070440003
+  },
+  "r20261201": {
+   "id": "r20261201",
+   "date": "2026-12-01",
+   "title": "Côtes 8 × 1'",
+   "min": 53,
+   "km": 7.3,
+   "dp": 352,
+   "hr": 146,
+   "gap": "6:16",
+   "ef": null,
+   "note": "Même côte à chaque fois, pente 19-20 % (baro + GPS). 24-27 m de D+ par rép., VAM 1450-1650 m/h, FC fin 165-173, max 175. Aucune baisse : la 8e est la meilleure.",
+   "t": 1796117494514
+  },
+  "r20261205": {
+   "id": "r20261205",
+   "date": "2026-12-05",
+   "title": "Footing plat Copenhague",
+   "min": 64,
+   "km": 11.3,
+   "dp": 37,
+   "hr": 139,
+   "gap": "5:39",
+   "ef": 76.4,
+   "note": "Fin de rhume, VFC 39 le matin. 95 % sous 152, découplage 0,4 %. EF plat 76,4 (10/11 : 78,6 ; 15/11 : 75,4). Sans ceinture (pas de ZoneSense).",
+   "t": 1796473121264
+  },
+  "r20261208": {
+   "id": "r20261208",
+   "date": "2026-12-08",
+   "title": "Boucle maison après le repas",
+   "min": 60,
+   "km": 10,
+   "dp": 230,
+   "hr": 150,
+   "gap": "5:46",
+   "ef": 67.5,
+   "note": "Après manger, fin de rhume. Boucle km 3,2-6 EF 67,5, km 6-9 EF 70,3 : FC gonflée par la digestion, comparaison faussée. Découplage 2,0 %. Sans ceinture.",
+   "t": 1796750546342
+  },
+  "r20261211": {
+   "id": "r20261211",
+   "date": "2026-12-11",
+   "title": "Sortie vallonnée 1h23 après renfo",
+   "min": 83,
+   "km": 13.9,
+   "dp": 352,
+   "hr": 157,
+   "gap": "5:44",
+   "ef": 67.8,
+   "note": "Hors boucle maison (460 m, descente à 250 m, remontée). Renfo jambes le matin. FC trop haute à allure facile : plat GAP 5:45 à FC 154 (EF plat 67,8 contre 76,4 le 05/12 et 78,6 le 10/11), descente km 4-6 à FC 149-155. Remontée finale +180 m à FC 169, max 181. Zones labo : 82 % Z3 ; avec SV1 152 : 61 % au-dessus. Ceinture, ZoneSense sans contraste (même valeur en descente et en montée), inexploitable. Comptée comme la SL de la semaine.",
+   "t": 1796994983143
+  }
+ },
+ "moves": {
+  "w3d4i0": {
+   "del": true,
+   "t": 1796111278087
+  }
+ }
+}
