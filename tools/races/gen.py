@@ -160,7 +160,7 @@ WILD["info"]=[
    "Place Ycoor : douches, salle de repos, massages, repas d'après-course, sacs coureurs.",
    "Finisher : éligible au tirage au sort de la Western States 100."]}
 ]
-WILD["verdict"]="<b>Le 110 est réaliste, à une condition.</b> C'est 2,4 fois le dénivelé de la dernière course, de nuit et en altitude. Le moteur et le pacing le permettent ; ce qui a limité, ce sont les jambes. Le 110 tient si le renfo 2 × par semaine et les back-to-back sont réellement faits d'ici l'été. Bilan d'étape après les Forts, en semaine 27."
+WILD['color']='#ec4899'
 FD={"Bregille":(220,40),"Montfaucon":(713,363),"Chemin de la Bro":(817,638),"Fontain":(1204,950),"Pugey":(1531,1293),"Avanne":(1658,1670),"Pont de Beure":(2105,2111),"Chaudanne":(2641,2474),"Passerelle Mazagran":(2657,2666),"Citadelle":(2735,2668),"Arrivée, La Rodia":(2804,2804)}
 for q in FORTS["pts"]:
     q["dp"],q["dm"]=FD.get(q["n"],(0,0))

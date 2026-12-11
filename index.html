@@ -1191,7 +1191,7 @@ function drawMap(R){
     if (gm){
       var seg = [t.pts[0]], col = gradCol(gradAt(R, 0));
       for (var i = 1; i < t.pts.length; i++){ seg.push(t.pts[i]); var c = gradCol(gradAt(R, t.km[i])); if (c !== col || i === t.pts.length - 1){ L.polyline(seg, { color: col, weight: 5, opacity: 1 }).addTo(map); seg = [t.pts[i]]; col = c; } }
-    } else L.polyline(t.pts, { color: getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#0e7490', weight: 4.5 }).addTo(map);
+    } else L.polyline(t.pts, { color: R.color || getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#0e7490', weight: 5 }).addTo(map);
     var hit = L.polyline(t.pts, { color: '#000', weight: 22, opacity: 0 }).addTo(map);
     (R.forts||[]).forEach(function(f){ L.marker(llAt(R, f), { icon: L.divIcon({ className: 'fmk', html: '🏰', iconSize: [16,16] }), interactive: false }).addTo(map); });
     R.pts.forEach(function(q){
