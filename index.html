@@ -258,6 +258,70 @@ ul.tplx .num{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-
 #infoSheet{z-index:35}
 #toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;z-index:40;max-width:calc(100% - 32px);box-shadow:0 6px 24px rgba(0,0,0,.2)}
 @media (prefers-reduced-motion:no-preference){ul.keys li,.sitem{transition:background .15s}}
+
+/* courses objectifs */
+.rhero{border-top:4px solid var(--c)}
+.rbadges{display:flex;flex-wrap:wrap;gap:6px}
+.rtitle{font-family:var(--f-display);font-weight:700;font-size:clamp(30px,8vw,44px);line-height:.95;color:var(--fg);margin:10px 0 0;letter-spacing:.01em}
+.rsub{font-family:var(--f-display);font-weight:600;font-size:18px;color:var(--muted);margin-top:2px}
+.rmeta{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px;font-size:14px;color:var(--text)}
+.rmeta b{color:var(--fg);font-weight:600}
+.cdown{display:inline-flex;align-items:baseline;gap:6px;margin-top:12px;font-family:var(--f-mono);color:var(--fg)}
+.cdown b{font-size:30px;font-weight:500;line-height:1}
+.cdown span{font-size:13px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+@media (min-width:520px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:900px){.stats{grid-template-columns:repeat(7,minmax(0,1fr))}}
+.stat{background:var(--sunk);border-radius:8px;padding:9px 10px;min-width:0}
+.stat b{display:block;font-family:var(--f-mono);font-weight:500;font-size:clamp(17px,4.6vw,21px);color:var(--fg);line-height:1.2;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stat b small{font-size:12px;color:var(--muted)}
+.stat span{font-size:12px;color:var(--muted)}
+.scenbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.scenbar .chips{margin-top:0}
+.chip button small{font-family:var(--f-mono);font-weight:500;opacity:.8;margin-left:4px}
+.profhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px}
+.profwrap{position:relative;margin-top:10px}
+.profbox{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:8px}
+svg.pf{display:block;user-select:none;-webkit-user-select:none}
+svg.pf text{font-family:var(--f-body)}
+svg.pf .ax{font-family:var(--f-mono);font-size:10px;fill:var(--muted)}
+svg.pf .lbl{font-size:11px;font-weight:600;fill:var(--fg)}
+svg.pf .lbl.minor{font-weight:500;fill:var(--muted)}
+svg.pf .cut{font-size:10px;font-weight:700;fill:var(--bad);font-family:var(--f-mono)}
+svg.pf .nt{font-size:10px;fill:var(--muted);font-family:var(--f-mono)}
+.ptip{position:absolute;top:0;left:0;pointer-events:none;background:var(--fg);color:var(--bg);border-radius:8px;padding:7px 10px;font-size:12px;line-height:1.4;white-space:nowrap;z-index:3;box-shadow:0 4px 18px rgba(0,0,0,.2)}
+.ptip b{font-family:var(--f-mono);font-weight:500}
+.plegend{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:12px;color:var(--muted)}
+.plegend i{display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--c);margin-right:5px;vertical-align:-1px}
+table.rt{font-size:13px}
+table.rt td,table.rt th{white-space:nowrap}
+table.rt td.nm,table.rt th.nm{position:sticky;left:0;background:var(--surface);z-index:1;white-space:normal;min-width:118px;max-width:170px}
+table.rt td.nm b{color:var(--fg);font-weight:600}
+table.rt td.nm .muted{display:block;font-size:11px;line-height:1.3;margin-top:2px}
+table.rt tr.minor td{color:var(--muted)}
+table.rt tr.big td{background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
+table.rt tr.big td.nm{background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
+table.rt .num{font-family:var(--f-mono);font-variant-numeric:tabular-nums;text-align:right}
+table.rt .eta{font-family:var(--f-mono);color:var(--fg);font-weight:500}
+.mg{font-family:var(--f-mono);font-size:12px;padding:1px 6px;border-radius:5px;color:var(--on-c);background:var(--c)}
+.ico{font-size:13px;letter-spacing:1px}
+.tag2{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:1px 6px;border-radius:5px;color:var(--on-c);background:var(--c);margin-left:4px;vertical-align:1px}
+.blocks{display:grid;gap:14px;margin-top:6px}
+.blocks h3{font-size:17px;margin:0 0 2px}
+.blocks ul{margin:4px 0 0;padding-left:18px}
+.blocks li{margin:4px 0}
+.blocks a,.srcs a{color:var(--accent)}
+.coach li{margin:6px 0}
+.clist{display:grid;gap:6px;margin-top:8px}
+.climb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:8px 10px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:8px}
+.climb b{color:var(--fg);font-weight:600;font-size:14px}
+.climb .r{font-family:var(--f-mono);font-size:13px;color:var(--fg);text-align:right}
+.climb .s{grid-column:1/-1;font-size:12px;color:var(--muted)}
+.prepbars{display:flex;align-items:flex-end;gap:3px;height:70px;margin-top:12px}
+.prepbars i{flex:1;background:var(--c);border-radius:3px 3px 1px 1px;min-height:3px;opacity:.85}
+.prepbars i.now{outline:2px solid var(--fg);outline-offset:1px}
+.srcs{font-size:13px;color:var(--muted)}
+.srcs a{margin-right:12px;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -277,7 +341,8 @@ ul.tplx .num{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-
   <a href="#plan" data-tab="plan">Plan</a>
   <a href="#seances" data-tab="seances">Séances</a>
   <a href="#cadre" data-tab="cadre">Cadre</a>
-  <a href="#courses" data-tab="courses">Courses</a>
+  <a href="#forts" data-tab="forts">Forts</a>
+  <a href="#wild" data-tab="wild">Wild 110</a>
 </div></nav>
 
 <main class="wrap">
@@ -370,26 +435,8 @@ ul.tplx .num{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-
   </div>
 </section>
 
-<section data-view="courses" id="v-courses" hidden>
-  <div class="grid2">
-    <div class="card"><span class="pill" style="--c:var(--ph-RACE1)">Objectif 1</span>
-      <h2 style="margin-top:8px">Trail des Forts, L'intégrale 72 km</h2>
-      <dl class="kv"><dt>Date</dt><dd>sam. 8 mai 2027, 7h00</dd><dt>Départ</dt><dd>La Rodia, Besançon</dd><dt>Distance</dt><dd>72 km, 2800 m D+</dd><dt>Bâtons</dt><dd>interdits</dd></dl>
-      <div class="tablebox" style="margin-top:10px"><table class="t"><thead><tr><th>Barrière</th><th>km</th><th>Heure</th></tr></thead><tbody>
-        <tr><td>Fontain</td><td class="num">38,5</td><td class="num">13:20</td></tr>
-        <tr><td>Avanne</td><td class="num">51</td><td class="num">15:20</td></tr>
-        <tr><td>Pont de Beure</td><td class="num">58</td><td class="num">16:35</td></tr>
-        <tr><td>Passerelle Mazagran</td><td class="num">68,5</td><td class="num">18:15</td></tr>
-      </tbody></table></div>
-      <p class="muted small" style="margin-top:8px">Barrières sur 6,2 km/h, susceptibles d'évoluer. Reconnaissances par portions : SL des semaines 15, 17 et 20.</p></div>
-    <div class="card"><span class="pill" style="--c:var(--ph-MONT)">Objectif 2</span> <span class="pill" style="--c:var(--ok)">✓ Inscrit au Wild 110</span>
-      <h2 style="margin-top:8px">Wildstrubel by UTMB</h2>
-      <dl class="kv"><dt>Wild 110</dt><dd>ven. 10 sept. 2027, 23h00, Crans-Montana</dd><dt></dt><dd>113 km, 6600 m D+, point haut 2800 m, barrière 30 h, bâtons autorisés</dd>
-</dl>
-      <div class="verdict" style="margin-top:12px"><b>Le 110 est réaliste, à une condition.</b> C'est 2,4 fois le dénivelé de la dernière course, de nuit et en altitude. Le moteur et le pacing le permettent ; ce qui a limité, ce sont les jambes. Le 110 tient si le renfo 2 × par semaine et les back-to-back sont réellement faits d'ici l'été. Bilan d'étape après les Forts, en semaine 27.</div>
-      <p class="muted small" style="margin-top:8px">Place obtenue le 17/11/2026.</p></div>
-  </div>
-</section>
+<section data-view="forts" id="v-forts" hidden></section>
+<section data-view="wild" id="v-wild" hidden></section>
 </main>
 
 <div class="sheet" id="syncSheet" hidden role="dialog" aria-modal="true" aria-label="Synchronisation"></div>
@@ -398,6 +445,7 @@ ul.tplx .num{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-
 <div id="toast" hidden></div>
 
 <script src="data.js"></script>
+<script src="races.js"></script>
 <script>
 (function(){
 var W = PLAN.weeks, P = PLAN.phases;
@@ -900,13 +948,209 @@ document.getElementById('v-cal').addEventListener('click', function(e){
   var g = e.target.closest('[data-gow]'); if (g){ go(+g.dataset.gow); location.hash = 'semaine'; }
 });
 
+/* ---------- courses objectifs ---------- */
+var RC = window.RACES || {}, DOW = ['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'];
+function minetti(i){ i = Math.max(-.45, Math.min(.45, i)); return (155.4*Math.pow(i,5) - 30.4*Math.pow(i,4) - 43.3*Math.pow(i,3) + 46.3*i*i + 19.5*i + 3.6) / 3.6; }
+function prepRace(R){
+  if (R._p) return R._p;
+  var x = [], y = [], e = [0], dp = [0], dm = [0], i;
+  for (i = 0; i < R.prof.length; i += 2){ x.push(R.prof[i]); y.push(R.prof[i+1]); }
+  for (i = 1; i < x.length; i++){ var d = (x[i]-x[i-1])*1000, dy = y[i]-y[i-1]; e.push(e[i-1] + (d > 0 ? d*minetti(dy/d)/1000 : 0)); dp.push(dp[i-1] + Math.max(0,dy)); dm.push(dm[i-1] + Math.max(0,-dy)); }
+  var kp = R.dp / dp[dp.length-1], kn = R.dm / dm[dm.length-1];
+  R._p = { x: x, y: y, e: e, dp: dp.map(function(v){ return v*kp; }), dm: dm.map(function(v){ return v*kn; }), E: e[e.length-1] };
+  return R._p;
+}
+function lerp(xs, ys, v){
+  if (v <= xs[0]) return ys[0]; var n = xs.length; if (v >= xs[n-1]) return ys[n-1];
+  var lo = 0, hi = n-1; while (hi - lo > 1){ var m = (lo+hi) >> 1; if (xs[m] <= v) lo = m; else hi = m; }
+  var t = (v - xs[lo]) / ((xs[hi] - xs[lo]) || 1); return ys[lo] + t*(ys[hi]-ys[lo]);
+}
+function raceStart(R){ var a = R.start.split('T'), d = pd(a[0]), t = a[1].split(':'); d.setHours(+t[0], +t[1], 0, 0); return d; }
+function scenOf(R){ var k = LS.get('scen_'+R.id, null); return R.scen.filter(function(s){ return s.k === k; })[0] || R.scen.filter(function(s){ return s.def; })[0]; }
+function stopsBefore(R, km){ return R.pts.reduce(function(a, p){ return a + (p.km < km - 1e-6 ? (p.stop||0) : 0); }, 0); }
+function stopsAll(R){ return R.pts.reduce(function(a, p){ return a + (p.stop||0); }, 0); }
+/* minutes depuis le départ : effort Minetti cumulé, dérive de fatigue linéaire, arrêts aux postes */
+function tAt(R, s, km){
+  var p = prepRace(R), ee = lerp(p.x, p.e, km), E = p.E, dr = R.drift || 0;
+  var base = (s.t - stopsAll(R)) / (E*(1 + dr/2));
+  return base*(ee + dr*ee*ee/(2*E)) + stopsBefore(R, km);
+}
+function kmAtMin(R, s, min){ var a = 0, b = R.km; for (var i = 0; i < 32; i++){ var m = (a+b)/2; if (tAt(R, s, m) < min) a = m; else b = m; } return (a+b)/2; }
+function atMin(R, min){ return new Date(raceStart(R).getTime() + min*60000); }
+function hm(d){ return String(d.getHours()).padStart(2,'0') + ':' + String(d.getMinutes()).padStart(2,'0'); }
+function dhm(R, d){ return (R.night ? DOW[d.getDay()] + ' ' : '') + hm(d); }
+function dur(min){ var h = Math.floor(min/60), m = Math.round(min - h*60); if (m === 60){ h++; m = 0; } return h + 'h' + String(m).padStart(2,'0'); }
+function cutMin(R, c){
+  var m = String(c).match(/(?:([a-zé]+)\.\s*)?(\d{1,2}):(\d{2})/); if (!m) return null;
+  var st = raceStart(R), d = new Date(st); d.setHours(+m[2], +m[3], 0, 0);
+  if (m[1]){ var tg = DOW.indexOf(m[1] + '.'); var g = 0; while ((d.getDay() !== tg || d < st) && g++ < 8) d.setDate(d.getDate() + 1); }
+  else if (d < st) d.setDate(d.getDate() + 1);
+  return (d - st) / 60000;
+}
+function nights(R, s){
+  if (!R.night) return []; var st = raceStart(R), end = s.t + 30, out = [], r = R.night.rise.split(':'), z = R.night.set.split(':');
+  for (var k = -1; k <= 2; k++){
+    var a = new Date(st); a.setDate(a.getDate() + k); a.setHours(+z[0], +z[1], 0, 0);
+    var b = new Date(st); b.setDate(b.getDate() + k + 1); b.setHours(+r[0], +r[1], 0, 0);
+    var ma = Math.max(0, (a - st)/60000), mb = Math.min(end, (b - st)/60000); if (mb > ma) out.push([ma, mb]);
+  }
+  return out;
+}
+function climbsOf(R, dir){
+  var p = prepRace(R), X = p.x, Y = p.y, tol = R.id === 'wild' ? 60 : 25, minG = R.id === 'wild' ? 300 : 110, res = [], i0 = 0, ext = 0, sg = dir > 0 ? 1 : -1;
+  for (var i = 1; i < X.length; i++){
+    if (sg*(Y[i] - Y[ext]) > 0) ext = i;
+    if (sg*(Y[ext] - Y[i]) > tol || i === X.length - 1){
+      if (sg*(Y[ext] - Y[i0]) >= minG) res.push({ a: X[i0], b: X[ext], y0: Y[i0], y1: Y[ext] });
+      var lo = i; for (var j = ext; j <= i; j++) if (sg*(Y[j] - Y[lo]) < 0) lo = j;
+      i0 = lo; ext = lo;
+    }
+    if (sg*(Y[i] - Y[i0]) < 0 && ext === i0){ i0 = i; ext = i; }
+  }
+  return res;
+}
+var SUP = { water: ['💧','eau'], drink: ['🥤','boissons'], food: ['🍌','solide'], hot: ['🍲','chaud'] };
+function supIcons(p){ return (p.s||[]).map(function(k){ return '<span title="'+SUP[k][1]+'">'+SUP[k][0]+'</span>'; }).join('') + (p.bag ? '<span title="sac d\'allègement">🎒</span>' : '') + (p.rest ? '<span title="repos">🛏️</span>' : ''); }
+function supText(p){ var t = (p.s||[]).map(function(k){ return SUP[k][1]; }); return t.length ? t.join(', ') : 'pas de ravitaillement'; }
+function mapsUrl(ll){ return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(ll); }
+function margin(m){ var c = m < 30 ? '--bad' : m < 60 ? '--warn' : '--ok'; return '<span class="mg" style="--c:var('+c+')">'+(m < 0 ? '-' : '+')+dur(Math.abs(m))+'</span>'; }
+var raceZoom = {};
+function renderRace(id){
+  var R = RC[id], el = document.getElementById('v-'+id); if (!R || !el) return;
+  var s = scenOf(R), p = prepRace(R), st = raceStart(R), days = Math.round((pd(R.start.slice(0,10)) - today) / 864e5);
+  var rav = R.pts.filter(function(q){ return q.s && q.s.length && q.type !== 'finish'; }).length;
+  var cuts = R.pts.filter(function(q){ return q.cut; });
+  var h = '<div class="card rhero" style="--c:var(--ph-'+R.phase+')"><div class="rbadges">'+R.badges.map(function(b, i){ return '<span class="pill" style="--c:'+(i ? 'var(--line2);color:var(--fg)' : 'var(--ph-'+R.phase+')')+'">'+esc(b)+'</span>'; }).join('')+'</div>'+
+    '<h2 class="rtitle">'+esc(R.name)+'</h2><div class="rsub">'+esc(R.sub)+'</div>'+
+    '<div class="rmeta"><span>📅 <b>'+esc(fmt(st,{weekday:'long',day:'numeric',month:'long',year:'numeric'}))+'</b> à <b>'+hm(st)+'</b></span><span>📍 '+esc(R.place)+'</span><span>'+(R.poles ? '🥢 bâtons autorisés' : '🚫 bâtons interdits')+'</span></div>'+
+    (days >= 0 ? '<div class="cdown"><b>J-'+days+'</b><span>'+(days > 13 ? Math.floor(days/7)+' semaines' : 'jours')+'</span></div>' : '<div class="cdown"><span>Course passée</span></div>')+
+    '<div class="stats">'+
+      '<div class="stat"><b>'+String(R.km).replace('.',',')+' <small>km</small></b><span>distance</span></div>'+
+      '<div class="stat"><b>+'+R.dp+' <small>m</small></b><span>dénivelé positif</span></div>'+
+      '<div class="stat"><b>-'+R.dm+' <small>m</small></b><span>dénivelé négatif</span></div>'+
+      '<div class="stat"><b>'+R.altMax+' <small>m</small></b><span>point haut</span></div>'+
+      '<div class="stat"><b>'+Math.round(R.km + R.dp/100)+' <small>km-e</small></b><span>km-effort ITRA</span></div>'+
+      '<div class="stat"><b>'+rav+'</b><span>postes de ravitaillement</span></div>'+
+      '<div class="stat"><b>'+esc(R.limit.split(' (')[0])+'</b><span>'+(R.limit.indexOf('(') > -1 ? esc(R.limit.split('(')[1].replace(')','')) : 'temps limite')+'</span></div>'+
+    '</div>'+(R.verdict ? '<div class="verdict" style="margin-top:14px">'+R.verdict+'</div>' : '')+'</div>';
+  /* profil */
+  h += '<div class="card"><div class="profhead"><div><div class="eyebrow">Profil</div><h2>Altitude, postes et barrières</h2></div><button type="button" class="btn small" data-rz="'+id+'">'+(raceZoom[id] ? 'Réduire' : 'Agrandir')+'</button></div>'+
+    '<div class="scenbar" style="margin-top:10px"><div class="chips">'+R.scen.map(function(x){ return '<span class="chip solo'+(x.k === s.k ? ' primary' : '')+'"><button type="button" data-scen="'+x.k+'" data-rid="'+id+'">'+esc(x.n)+'<small>'+dur(x.t)+'</small></button></span>'; }).join('')+'</div></div>'+
+    '<div class="profwrap"><div class="profbox" id="pf-'+id+'"></div><div class="ptip" id="tip-'+id+'" hidden></div></div>'+
+    '<div class="plegend"><span><i style="--c:var(--warn)"></i>ravito solide</span><span><i style="--c:var(--k-z2)"></i>boissons ou eau</span><span><i style="--c:var(--ok)"></i>assistance autorisée</span><span><i style="--c:var(--bad)"></i>barrière horaire</span>'+(R.night ? '<span><i style="--c:var(--line2)"></i>nuit (scénario choisi)</span>' : '')+(R.forts ? '<span>🏰 fort</span>' : '')+'</div>'+
+    '<p class="muted small" style="margin-top:6px">Touchez ou survolez le profil pour lire altitude, dénivelé cumulé et heure estimée. Scénario choisi : '+esc(s.n)+', arrivée en '+dur(s.t)+'.</p></div>';
+  /* tableau des postes */
+  var prev = null;
+  var rows = R.pts.map(function(q){
+    var eta = tAt(R, s, q.km), d = atMin(R, eta), cm = q.cut ? cutMin(R, q.cut) : null;
+    var seg = prev ? '<span class="num">'+(q.km - prev.km).toFixed(1).replace('.',',')+' km</span> <span class="muted">+'+(q.dp - prev.dp)+' / -'+(q.dm - prev.dm)+'</span>' : '';
+    var big = q.a || q.type;
+    var r = '<tr class="'+(q.minor ? 'minor' : '')+(big ? ' big' : '')+'"><td class="nm"><b>'+esc(q.n)+'</b>'+(q.a === true ? '<span class="tag2" style="--c:var(--ok)">assistance</span>' : '')+(q.a === false && !q.type ? '' : '')+(q.note ? '<span class="muted">'+esc(q.note)+'</span>' : '')+'</td>'+
+      '<td class="num">'+q.km.toFixed(1).replace('.',',')+'</td><td class="eta">'+(q.type === 'start' ? hm(st) : dhm(R, d))+'</td>'+
+      '<td class="num">'+(q.cut ? esc(q.cut) : '')+'</td><td>'+(cm != null ? margin(cm - eta) : '')+'</td><td class="ico">'+supIcons(q)+'</td>'+
+      '<td class="num">'+q.alt+'</td><td class="num">+'+q.dp+'</td><td class="num">-'+q.dm+'</td><td>'+seg+'</td>'+
+      (R.id === 'wild' ? '<td class="num muted">'+(q.org ? esc(q.org[0])+' · '+esc(q.org[1]) : '')+'</td>' : '')+
+      '<td>'+(q.ll ? '<a href="'+mapsUrl(q.ll)+'" target="_blank" rel="noopener" aria-label="Carte : '+esc(q.n)+'">🗺️</a>' : '')+'</td></tr>';
+    prev = q; return r;
+  }).join('');
+  h += '<div class="card"><div class="eyebrow">Postes</div><h2>Ravitaillements, barrières et passages</h2>'+
+    '<p class="muted small" style="margin-top:4px">💧 eau · 🥤 boissons · 🍌 solide · 🍲 chaud · 🎒 sac d\'allègement · 🛏️ repos. Heure estimée : scénario '+esc(s.n)+'. Marge : avance sur la barrière.</p>'+
+    '<div class="tablebox" style="margin-top:8px"><table class="t rt"><thead><tr><th class="nm">Poste</th><th class="num">km</th><th>Estimé</th><th class="num">Barrière</th><th>Marge</th><th>Ravito</th><th class="num">Alt.</th><th class="num">D+</th><th class="num">D-</th><th>Tronçon</th>'+(R.id === 'wild' ? '<th class="num">Orga : 1er · dernier</th>' : '')+'<th></th></tr></thead><tbody>'+rows+'</tbody></table></div></div>';
+  /* assistance */
+  var plan = R.crewPlan.map(function(n){ var q = R.pts.filter(function(x){ return x.n === n; })[0]; if (!q) return '';
+    var ts = R.scen.map(function(x){ return atMin(R, tAt(R, x, q.km)); });
+    return '<tr><td class="nm"><b>'+esc(q.n)+'</b></td><td class="num">'+q.km.toFixed(1).replace('.',',')+'</td><td class="eta">'+dhm(R, ts[0])+'</td><td class="eta"><b>'+dhm(R, ts[R.scen.indexOf(R.scen.filter(function(x){ return x.def; })[0])])+'</b></td><td class="eta">'+dhm(R, ts[ts.length-1])+'</td><td class="small">'+esc(supText(q))+'</td></tr>'; }).join('');
+  h += '<div class="card"><div class="eyebrow">Pour l\'équipe d\'assistance</div><h2>Où et quand le retrouver</h2>'+
+    '<div class="tablebox" style="margin-top:10px"><table class="t rt"><thead><tr><th class="nm">Point</th><th class="num">km</th>'+R.scen.map(function(x){ return '<th>'+esc(x.n)+'</th>'; }).join('')+'<th>Sur place</th></tr></thead><tbody>'+plan+'</tbody></table></div>'+
+    '<p class="muted small" style="margin-top:6px">Fenêtre de passage entre le scénario rapide et le prudent : arriver au début de la fenêtre, suivre le direct pour affiner.</p>'+
+    '<div class="blocks" style="margin-top:12px">'+R.crew.map(function(b){ return '<div><h3>'+esc(b.h)+'</h3><ul>'+b.li.map(function(x){ return '<li>'+x+'</li>'; }).join('')+'</ul></div>'; }).join('')+'</div></div>';
+  /* lecture coach + infos */
+  var cl = climbsOf(R, 1), dl = climbsOf(R, -1);
+  function cItem(c, up){ var len = Math.abs(c.b - c.a), g = Math.abs(c.y1 - c.y0), ta = tAt(R, s, Math.min(c.a, c.b)), tb = tAt(R, s, Math.max(c.a, c.b));
+    return '<div class="climb" style="--c:var('+(up ? '--warn' : '--k-z2')+')"><b>km '+c.a.toFixed(1).replace('.',',')+' à '+c.b.toFixed(1).replace('.',',')+'</b><span class="r">'+(up ? '+' : '-')+Math.round(g)+' m</span>'+
+      '<span class="s">'+c.y0+' → '+c.y1+' m · '+len.toFixed(1).replace('.',',')+' km à '+Math.round(g/len/10)+' % · environ '+dur(tb - ta)+' · passage vers '+dhm(R, atMin(R, ta))+'</span></div>'; }
+  h += '<div class="grid2"><div class="card"><div class="eyebrow">Lecture coach</div><h2>Ce qui fera la course</h2><ul class="plain coach">'+R.coach.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('')+'</ul>'+
+    '<div class="eyebrow" style="margin-top:14px">Montées principales</div><div class="clist">'+cl.map(function(c){ return cItem(c, true); }).join('')+'</div>'+
+    '<div class="eyebrow" style="margin-top:14px">Descentes principales</div><div class="clist">'+dl.map(function(c){ return cItem(c, false); }).join('')+'</div></div>'+
+    '<div class="card"><div class="eyebrow">Infos coureur</div><h2>Règlement et logistique</h2><div class="blocks" style="margin-top:8px">'+R.info.map(function(b){ return '<div><h3>'+esc(b.h)+'</h3><ul>'+b.li.map(function(x){ return '<li>'+x+'</li>'; }).join('')+'</ul></div>'; }).join('')+'</div></div></div>';
+  /* préparation : semaines du plan qui mènent à cette course */
+  var ws = W.filter(function(w){ return R.prep.indexOf(w.phase) > -1; });
+  if (ws.length){
+    var mx = Math.max.apply(null, ws.map(function(w){ return w.h; })), cw = W[CUR];
+    var ph = []; ws.forEach(function(w){ var l = ph[ph.length-1]; if (l && l.k === w.phase) l.ws.push(w); else ph.push({ k: w.phase, ws: [w] }); });
+    h += '<div class="card" style="--c:var(--ph-'+R.phase+')"><div class="eyebrow">Préparation</div><h2>Les '+ws.length+' semaines qui mènent à la course</h2>'+
+      '<div class="prepbars">'+ws.map(function(w){ return '<i data-gow="'+W.indexOf(w)+'" title="S'+w.n+' · '+hh(w.h)+' · +'+w.dp+'" style="--c:var(--ph-'+w.phase+');height:'+Math.max(4, w.h/mx*100)+'%;cursor:pointer"'+(w === cw ? ' class="now"' : '')+'></i>'; }).join('')+'</div>'+
+      '<div class="phaselist" style="margin-top:12px">'+ph.map(function(g){ var a = g.ws[0], b = g.ws[g.ws.length-1], e = pd(b.start); e.setDate(e.getDate()+6);
+        return '<div class="phase" style="--c:var(--ph-'+g.k+')"><span class="bar"></span><div><b>'+esc(P[g.k].name)+'</b> <span class="when">S'+a.n+(b !== a ? ' à S'+b.n : '')+' · '+esc(fmt(pd(a.start)))+' au '+esc(fmt(e))+' · '+hh(g.ws.reduce(function(t, w){ return t + w.h; }, 0))+' · +'+g.ws.reduce(function(t, w){ return t + w.dp; }, 0)+' m</span><p class="muted small">'+esc(P[g.k].desc)+'</p></div></div>'; }).join('')+'</div>'+
+      '<div class="note" style="--c:var(--ph-'+R.phase+')">Plan de course détaillé (allures, FC et nutrition par tronçon) : à construire ici en fin de spécifique, comme pour la Renarde.</div></div>';
+  }
+  h += '<p class="srcs">Sources : '+R.src.map(function(x){ return '<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+'</a>'; }).join('')+'<br>Données relevées le 11/12/2026, sous réserve de modification par l\'organisation. Heures estimées : modèle Minetti calé sur la Renarde.</p>';
+  el.innerHTML = h;
+  drawProfile(R);
+}
+function drawProfile(R){
+  var box = document.getElementById('pf-'+R.id); if (!box || !box.offsetParent) return;
+  var s = scenOf(R), p = prepRace(R), cw = box.clientWidth || 340, W_ = raceZoom[R.id] ? Math.max(cw, R.id === 'wild' ? 1400 : 1100) : Math.max(cw, 320);
+  var narrow = W_ < 560, H = narrow ? 300 : 340, T = narrow ? 92 : 100, B = 30, L = 38, Rr = narrow ? 34 : 56, iw = W_ - L - Rr, ih = H - T - B;
+  var amin = Math.floor((R.altMin - 40) / 100) * 100, amax = Math.ceil((R.altMax + 20) / 100) * 100;
+  var X = function(km){ return L + km / R.km * iw; }, Y = function(a){ return T + ih * (1 - (a - amin) / (amax - amin)); };
+  var g = '<svg class="pf" width="'+W_+'" height="'+H+'" viewBox="0 0 '+W_+' '+H+'" role="img" aria-label="Profil altimétrique '+esc(R.name)+'"><defs><linearGradient id="gr-'+R.id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".55"/><stop offset="1" stop-color="var(--accent)" stop-opacity=".06"/></linearGradient></defs>';
+  /* nuit */
+  nights(R, s).forEach(function(n){ var a = kmAtMin(R, s, n[0]), b = kmAtMin(R, s, n[1]); g += '<rect x="'+X(a)+'" y="'+T+'" width="'+Math.max(0, X(b)-X(a))+'" height="'+ih+'" fill="var(--fg)" opacity=".09"/><text class="nt" x="'+(X(a)+4)+'" y="'+(T+ih-6)+'">🌙 nuit</text>'; });
+  /* grille */
+  var step = (amax - amin) > 1200 ? 500 : (amax - amin) > 500 ? 200 : 100;
+  for (var a = Math.ceil(amin/step)*step; a <= amax; a += step) g += '<line x1="'+L+'" x2="'+(L+iw)+'" y1="'+Y(a)+'" y2="'+Y(a)+'" stroke="var(--line)"/><text class="ax" x="'+(L-4)+'" y="'+(Y(a)+3)+'" text-anchor="end">'+a+'</text>';
+  var ks = iw / R.km < 7 ? 10 : 5;
+  for (var k = 0; k <= R.km; k += ks) g += '<text class="ax" x="'+X(k)+'" y="'+(H-10)+'" text-anchor="middle">'+k+'</text><line x1="'+X(k)+'" x2="'+X(k)+'" y1="'+(T+ih)+'" y2="'+(T+ih+4)+'" stroke="var(--line2)"/>';
+  g += '<text class="ax" x="'+(L+iw)+'" y="'+(H-10)+'" text-anchor="end" opacity="0">.</text>';
+  /* aire */
+  var d = 'M'+X(p.x[0])+','+Y(p.y[0]); for (var i = 1; i < p.x.length; i++) d += 'L'+X(p.x[i]).toFixed(1)+','+Y(p.y[i]).toFixed(1);
+  g += '<path d="'+d+'L'+X(R.km)+','+(T+ih)+'L'+X(0)+','+(T+ih)+'Z" fill="url(#gr-'+R.id+')"/><path d="'+d+'" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/>';
+  /* forts */
+  (R.forts||[]).forEach(function(f){ g += '<text x="'+X(f)+'" y="'+(Y(lerp(p.x, p.y, f))-6)+'" text-anchor="middle" font-size="11">🏰</text>'; });
+  /* postes */
+  var lastX = -99, gap = narrow ? 13 : 15;
+  R.pts.forEach(function(q){
+    var x = X(q.km), yy = Y(lerp(p.x, p.y, q.km)), food = (q.s||[]).indexOf('food') > -1, col = q.a ? 'var(--ok)' : food ? 'var(--warn)' : (q.s||[]).length ? 'var(--k-z2)' : 'var(--line2)';
+    g += '<line x1="'+x+'" x2="'+x+'" y1="'+(T-4)+'" y2="'+(T+ih)+'" stroke="'+col+'" stroke-width="'+(q.minor ? 1 : 1.5)+'" stroke-dasharray="'+(q.minor ? '2 3' : '4 3')+'" opacity="'+(q.minor ? .7 : .9)+'"/>';
+    g += '<circle cx="'+x+'" cy="'+yy+'" r="'+(q.minor ? 2.5 : 4)+'" fill="var(--surface)" stroke="'+col+'" stroke-width="2"/>';
+    if (q.cut) g += '<rect x="'+(x-3)+'" y="'+(T-8)+'" width="6" height="6" fill="var(--bad)" transform="rotate(45 '+x+' '+(T-5)+')"/>';
+    if (x - lastX >= gap || q.type === 'finish'){
+      var lab = q.type === 'finish' ? 'Arrivée' : q.n.replace('Besançon, ','').replace('Barrage de ','').replace('Passerelle ','');
+      if (narrow && lab.length > 13) lab = lab.slice(0, 12) + '.';
+      g += '<text class="lbl'+(q.minor ? ' minor' : '')+'" transform="translate('+(x+3)+','+(T-12)+') rotate(-50)">'+esc(lab)+(q.cut ? ' <tspan class="cut">'+esc(q.cut.replace(/^[a-zé]+\.\s*/,''))+'</tspan>' : '')+'</text>';
+      lastX = x;
+    }
+  });
+  g += '<line id="cx-'+R.id+'" x1="0" x2="0" y1="'+T+'" y2="'+(T+ih)+'" stroke="var(--fg)" stroke-width="1" opacity="0"/><circle id="cd-'+R.id+'" r="4" fill="var(--fg)" opacity="0"/>';
+  g += '<rect x="'+L+'" y="0" width="'+iw+'" height="'+H+'" fill="transparent" data-pfhit="'+R.id+'"/></svg>';
+  box.innerHTML = g;
+  var svg = box.querySelector('svg'), tip = document.getElementById('tip-'+R.id), line = document.getElementById('cx-'+R.id), dot = document.getElementById('cd-'+R.id);
+  function show(ev){
+    var r = svg.getBoundingClientRect(), px = ev.clientX - r.left, km = Math.max(0, Math.min(R.km, (px - L) / iw * R.km)), alt = Math.round(lerp(p.x, p.y, km));
+    var nx = R.pts.filter(function(q){ return q.km > km + .05 && (q.s||[]).length; })[0], mm = tAt(R, s, km);
+    line.setAttribute('x1', X(km)); line.setAttribute('x2', X(km)); line.setAttribute('opacity', .6); dot.setAttribute('cx', X(km)); dot.setAttribute('cy', Y(alt)); dot.setAttribute('opacity', 1);
+    tip.innerHTML = '<b>km '+km.toFixed(1).replace('.',',')+'</b> · '+alt+' m<br>+'+Math.round(lerp(p.x, p.dp, km))+' / -'+Math.round(lerp(p.x, p.dm, km))+' m<br>'+esc(s.n)+' : <b>'+dhm(R, atMin(R, mm))+'</b> ('+dur(mm)+')'+(nx ? '<br>Prochain ravito : '+esc(nx.n)+' à '+(nx.km - km).toFixed(1).replace('.',',')+' km' : '');
+    tip.hidden = false;
+    var wr = box.parentNode.getBoundingClientRect(), tx = ev.clientX - wr.left + 12, tw = tip.offsetWidth;
+    if (tx + tw > wr.width) tx = ev.clientX - wr.left - tw - 12; tip.style.transform = 'translate('+Math.max(0, tx)+'px,'+(T - 10)+'px)';
+  }
+  function hide(){ tip.hidden = true; line.setAttribute('opacity', 0); dot.setAttribute('opacity', 0); }
+  svg.addEventListener('pointermove', show); svg.addEventListener('pointerdown', show); svg.addEventListener('pointerleave', hide);
+}
+document.addEventListener('click', function(e){
+  var b = e.target.closest('[data-scen]'); if (b){ LS.set('scen_'+b.dataset.rid, b.dataset.scen); var y = window.scrollY; renderRace(b.dataset.rid); window.scrollTo(0, y); return; }
+  var z = e.target.closest('[data-rz]'); if (z){ raceZoom[z.dataset.rz] = !raceZoom[z.dataset.rz]; z.textContent = raceZoom[z.dataset.rz] ? 'Réduire' : 'Agrandir'; drawProfile(RC[z.dataset.rz]); }
+});
+var rzT; window.addEventListener('resize', function(){ clearTimeout(rzT); rzT = setTimeout(function(){ if (cur === 'forts' || cur === 'wild') drawProfile(RC[cur]); }, 150); });
+
 /* ---------- routes ---------- */
-var VIEWS = ['semaine','cal','renfo','plan','seances','cadre','courses'], cur = null;
+var VIEWS = ['semaine','cal','renfo','plan','seances','cadre','forts','wild'], cur = null;
 function route(){
-  var v = (location.hash||'').slice(1); if (VIEWS.indexOf(v) < 0) v = 'semaine';
+  var v = (location.hash||'').slice(1); if (v === 'courses') v = 'forts'; if (VIEWS.indexOf(v) < 0) v = 'semaine';
   VIEWS.forEach(function(x){ document.getElementById('v-'+x).hidden = x !== v; });
   document.querySelectorAll('#tabs a').forEach(function(a){ a.setAttribute('aria-current', a.dataset.tab === v ? 'page' : 'false'); });
-  if (v === 'semaine') renderWeek(); if (v === 'renfo') renderRenfo(); if (v === 'cal') renderCal();
+  if (v === 'semaine') renderWeek(); if (v === 'renfo') renderRenfo(); if (v === 'cal') renderCal(); if (v === 'forts' || v === 'wild') renderRace(v);
   if (cur !== v) window.scrollTo(0,0); cur = v;
 }
 function refresh(){ J = LS.get('journal', J) || J; ['done','renfo','notes','exos','tpls','runs','moves'].forEach(function(k){ if (!J[k]) J[k] = {}; }); route(); }
