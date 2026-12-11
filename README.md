@@ -9,7 +9,7 @@ s'ajoute à l'écran d'accueil de l'iPhone (Partager → Sur l'écran d'accueil)
 
 - `index.html` : l'app (mise en page, styles, logique). Aucune étape de build, aucune dépendance.
 - `data.js` : **tout le contenu du plan** (semaines, phases, exercices, modèles de renfo).
-- `races.js` : les deux courses objectifs (onglets Forts et Wild 110) : profil (km, altitude), postes (ravitos, barrières, assistance, coordonnées), infos coureur et assistance, scénarios de temps (`scen`, minutes), dérive de fatigue (`drift`). Données officielles relevées le 11/12/2026 (traildesforts.com, tracedetrail.fr, wildstrubel.utmb.world).
+- `races.js` : les deux courses objectifs (onglets Forts et Wild 110) : profil (km, altitude), postes (ravitos, barrières, assistance, coordonnées), infos coureur et assistance, scénarios de temps (`scen`, minutes), dérive de fatigue (`drift`). Données officielles relevées le 11/12/2026 (traildesforts.com, tracedetrail.fr, wildstrubel.utmb.world). Régénérer avec `python3 tools/races/gen.py` (sources dans `tools/races/`). Traces GPS encodées en polyline (`trk`), carte Leaflet chargée depuis unpkg à l'ouverture d'une page course.
 - `sync.js` : synchronisation du journal entre appareils via ce dépôt.
 - `sw.js` : hors ligne (réseau d'abord, copie enregistrée sinon).
 - `manifest.webmanifest`, `icons/` : réglages de l'app sur l'écran d'accueil.
