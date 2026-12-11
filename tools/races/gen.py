@@ -222,13 +222,13 @@ FORTS["gearNote"]="Matériel à présenter sur demande avant le départ, pendant
 WILD["legs"]=[
  {"from":"Crans-Montana","to":"Leukerbad","opts":[{"m":"🚗","t":50,"d":"par Sierre et Leuk"}]},
  {"from":"Leukerbad","to":"Kandersteg","opts":[
-   {"m":"🚗🚆","t":66,"d":"train-auto du Lötschberg à Goppenstein","train":{"drive":45,"first":"05:15","last":"23:06","ride":16,"after":5}},
-   {"m":"🚗","t":180,"d":"par Berne, Spiez et Frutigen"}]},
+   {"m":"🚗🚆","t":66,"d":"train-auto du Lötschberg à Goppenstein","via":"Autoverlad Goppenstein","train":{"drive":45,"first":"05:15","last":"23:06","ride":16,"after":5}},
+   {"m":"🚗","t":180,"d":"par Berne, Spiez et Frutigen","via":"Bern|Spiez"}]},
  {"from":"Kandersteg","to":"Adelboden","opts":[{"m":"🚗","t":45,"d":"par Frutigen"}]},
- {"from":"Adelboden","to":"Lenk","opts":[{"m":"🚗","t":90,"d":"par Frutigen et Spiez (Hahnenmoos fermé)"}]},
+ {"from":"Adelboden","to":"Lenk","opts":[{"m":"🚗","t":90,"d":"par Frutigen et Spiez (Hahnenmoos fermé)","via":"Spiez"}]},
  {"from":"Lenk","to":"Barrage de Tseuzier","opts":[
-   {"m":"🚗🚆","t":180,"d":"par Spiez, train-auto du Lötschberg, Sion et Ayent","train":{"drive":85,"first":"05:15","last":"23:06","ride":16,"after":80}},
-   {"m":"🚗","t":195,"d":"par le col du Pillon, Aigle et Sion"}]},
+   {"m":"🚗🚆","t":180,"d":"par Spiez, train-auto du Lötschberg, Sion et Ayent","via":"Autoverlad Kandersteg|Sion","train":{"drive":85,"first":"05:15","last":"23:06","ride":16,"after":80}},
+   {"m":"🚗","t":195,"d":"par le col du Pillon, Aigle et Sion","via":"Col du Pillon|Aigle"}]},
  {"from":"Barrage de Tseuzier","to":"Arrivée, Crans-Montana","opts":[{"m":"🚗","t":35,"d":"par Ayent"}]}
 ]
 FORTS["legs"]=[

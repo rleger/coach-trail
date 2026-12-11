@@ -344,6 +344,7 @@ table.rt .eta{font-family:var(--f-mono);color:var(--fg);font-weight:500}
 .jl .ln{border-left:2px dashed var(--line2);margin-left:8px;min-height:28px}
 .jl .ops{display:flex;flex-wrap:wrap;gap:6px;padding:6px 0}
 .jo{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;border:1px solid var(--line2);border-radius:8px;padding:4px 8px;font-size:12px;background:var(--bg)}
+.jo{color:var(--fg);text-decoration:none}.jo:hover{border-color:var(--accent)}.jo .go{font-size:12px;margin-left:auto}
 .jo .m{font-size:14px}.jo .t{font-family:var(--f-mono);font-weight:700}.jo .r{color:var(--muted)}
 .jo .g{font-family:var(--f-mono);font-weight:700;color:var(--c)}
 .gear{columns:2 300px;column-gap:24px;margin-top:10px}.gear>div{break-inside:avoid;margin-bottom:12px}
@@ -1084,11 +1085,12 @@ function crewJourney(R, s){
     var dep = (A.type === 'start' ? 0 : tAt(R, s, A.km)) + 10, eta = tAt(R, s, B.km);
     var ops = L.opts.map(function(o){ var o2 = {}; for (var k in o) o2[k] = o[k]; var arr = arrive(o2, dep), mg = eta - arr;
       var c = mg >= 30 ? 'var(--ok)' : (mg >= 0 ? 'var(--warn)' : 'var(--bad)');
-      return '<span class="jo" style="--c:'+c+'"><span class="m">'+o.m+'</span><span class="t">'+dur(o.t)+'</span><span class="r">'+esc(o.d)+(o2._wait ? ', attente train '+dur(o2._wait) : '')+'</span><span class="g">'+(mg >= 0 ? 'là '+dur(mg)+' avant' : 'arrive '+dur(-mg)+' trop tard')+'</span></span>'; }).join('');
+      var url = 'https://www.google.com/maps/dir/?api=1&origin='+A.ll+'&destination='+B.ll+'&travelmode='+(o.m === '🚶' ? 'walking' : 'driving')+(o.via ? '&waypoints='+encodeURIComponent(o.via) : '');
+      return '<a class="jo" href="'+url+'" target="_blank" rel="noopener" style="--c:'+c+'"><span class="m">'+o.m+'</span><span class="t">'+dur(o.t)+'</span><span class="r">'+esc(o.d)+(o2._wait ? ', attente train '+dur(o2._wait) : '')+'</span><span class="g">'+(mg >= 0 ? 'avance '+dur(mg) : 'retard '+dur(-mg))+'</span><span class="go">🗺️</span></a>'; }).join('');
     h += '<div class="jl"><span class="ln"></span><div class="ops">'+ops+'</div></div>' + node(B, i === R.legs.length - 1);
   });
   return '<div class="eyebrow" style="margin-top:16px">Trajets de l\'assistance</div>'+
-    '<p class="muted small" style="margin-top:4px">'+(R.pts.some(function(q){ return q.a === true && q.type !== 'finish'; }) ? '<b style="color:var(--ok)">Assistance</b> : arrêts où l\'équipe peut te ravitailler, à assurer. <b>Optionnel</b> : simple point d\'encouragement, sans assistance, à faire seulement si le timing le permet. ' : '<b>Optionnel</b> : pas d\'assistance officielle confirmée pour l\'instant (règles avec le programme 2027), tous les points sont des passages d\'encouragement. ')+'Fenêtre de passage : rapide · <b>cible</b> · prudent. Pour chaque trajet, départ 10 min après le passage du coureur (scénario '+esc(s.n)+'), puis avance de l\'équipe sur son arrivée au point suivant.</p>'+
+    '<p class="muted small" style="margin-top:4px">'+(R.pts.some(function(q){ return q.a === true && q.type !== 'finish'; }) ? '<b style="color:var(--ok)">Assistance</b> : arrêts où l\'équipe peut te ravitailler, à assurer. <b>Optionnel</b> : simple point d\'encouragement, sans assistance, à faire seulement si le timing le permet. ' : '<b>Optionnel</b> : pas d\'assistance officielle confirmée pour l\'instant (règles avec le programme 2027), tous les points sont des passages d\'encouragement. ')+'Fenêtre de passage : rapide · <b>cible</b> · prudent. Pour chaque trajet, départ 10 min après le passage du coureur (scénario '+esc(s.n)+'), puis avance (ou retard) de l\'équipe sur ton arrivée au point suivant. Touchez un trajet pour l\'ouvrir dans Google Maps.</p>'+
     '<div class="jr">'+h+'</div>'+(R.legNote ? '<p class="muted small" style="margin-top:8px">'+esc(R.legNote)+'</p>' : '');
 }
 function gearCard(R){
