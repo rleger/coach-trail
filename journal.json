@@ -269,6 +269,108 @@
     }
    ]
   },
+  "rmx4f8ku1vhai": {
+   "id": "rmx4f8ku1vhai",
+   "date": "2026-12-01",
+   "tpl": "A",
+   "mini": false,
+   "name": "Force jambes",
+   "rpe": null,
+   "note": "",
+   "t": 1796112925028,
+   "items": [
+    {
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ],
+     "ex": "fb"
+    },
+    {
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ],
+     "ex": "sdt"
+    },
+    {
+     "sets": [
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      },
+      {
+       "r": 6,
+       "kg": 12
+      }
+     ],
+     "ex": "stepup"
+    },
+    {
+     "sets": [
+      {
+       "r": 10,
+       "kg": 12
+      },
+      {
+       "r": 10,
+       "kg": 12
+      }
+     ],
+     "ex": "mol1"
+    },
+    {
+     "sets": [
+      {
+       "r": 20,
+       "kg": 0
+      }
+     ],
+     "ex": "pompes"
+    },
+    {
+     "sets": [
+      {
+       "r": 12,
+       "kg": 12
+      },
+      {
+       "r": 12,
+       "kg": 12
+      },
+      {
+       "r": 12,
+       "kg": 12
+      }
+     ],
+     "ex": "squat"
+    }
+   ]
+  },
   "rmxeyqzaxwfzv": {
    "id": "rmxeyqzaxwfzv",
    "date": "2026-12-08",
@@ -417,6 +519,96 @@
      ]
     }
    ]
+  },
+  "rmxitnp4v2ryt": {
+   "id": "rmxitnp4v2ryt",
+   "date": "2026-12-11",
+   "tpl": "",
+   "mini": false,
+   "name": "Renfo",
+   "rpe": null,
+   "note": "",
+   "t": 1796983797546,
+   "items": [
+    {
+     "sets": [
+      {
+       "r": 15,
+       "kg": 15
+      },
+      {
+       "r": 15,
+       "kg": 15
+      },
+      {
+       "r": 15,
+       "kg": 15
+      }
+     ],
+     "ex": "squat"
+    },
+    {
+     "sets": [
+      {
+       "r": 5,
+       "kg": 15
+      },
+      {
+       "r": 5,
+       "kg": 15
+      }
+     ],
+     "ex": "fb"
+    },
+    {
+     "sets": [
+      {
+       "r": 30,
+       "kg": 0
+      }
+     ],
+     "ex": "pompes"
+    },
+    {
+     "sets": [
+      {
+       "r": 20,
+       "kg": 7.5
+      },
+      {
+       "r": 10,
+       "kg": 7.5
+      }
+     ],
+     "ex": "biceps"
+    },
+    {
+     "sets": [
+      {
+       "r": 10,
+       "kg": 12
+      },
+      {
+       "r": 10,
+       "kg": 12
+      }
+     ],
+     "ex": "sdt"
+    },
+    {
+     "sets": [
+      {
+       "r": 10,
+       "kg": 7.5
+      },
+      {
+       "r": 10,
+       "kg": 7.5
+      }
+     ],
+     "ex": "umxitqyxm"
+    }
+   ]
   }
  },
  "notes": {},
@@ -427,6 +619,13 @@
    "short": "Tirage menton",
    "unit": "reps",
    "t": 1795507880024
+  },
+  "umxitqyxm": {
+   "id": "umxitqyxm",
+   "name": "Soulevé épaules bras tendus",
+   "short": "Soulevé épaul.",
+   "unit": "reps",
+   "t": 1796983785562
   }
  },
  "tpls": {},
@@ -566,7 +765,7 @@
    "date": "2026-12-08",
    "title": "Boucle maison après le repas",
    "min": 60,
-   "km": 10.0,
+   "km": 10,
    "dp": 230,
    "hr": 150,
    "gap": "5:46",
