@@ -298,6 +298,11 @@ table.rt td,table.rt th{white-space:nowrap}
 table.rt td.nm,table.rt th.nm{position:sticky;left:0;background:var(--surface);z-index:1;white-space:normal;min-width:118px;max-width:170px}
 table.rt td.nm b{color:var(--fg);font-weight:600}
 table.rt td.nm .muted{display:block;font-size:11px;line-height:1.3;margin-top:2px}
+table.rt td small,table.rt th small{display:block;font-size:10.5px;color:var(--muted);font-weight:500;margin-top:1px}
+table.rt td.nm a{color:inherit;text-decoration:none}
+table.rt tr.iv td{padding-top:2px;padding-bottom:2px;font-size:11.5px;color:var(--muted);font-family:var(--f-mono);border-bottom:0;background:none}
+table.rt tr.iv td.nm{background:var(--surface);padding-left:14px}
+table.rt tr.iv .up{color:var(--warn);font-weight:600}table.rt tr.iv .dn{color:var(--k-z2);font-weight:600;margin-left:4px}table.rt tr.iv .tm{margin-left:10px}
 table.rt tr.minor td{color:var(--muted)}
 table.rt tr.big td{background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
 table.rt tr.big td.nm{background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
@@ -1134,22 +1139,22 @@ function renderRace(id){
     '<div class="plegend">'+(gm ? GRAD.map(function(g){ return '<span><i style="--c:'+g[1]+'"></i>'+g[2]+'</span>'; }).join('') : '<span><i style="--c:var(--warn)"></i>ravito solide</span><span><i style="--c:var(--k-z2)"></i>boissons ou eau</span><span><i style="--c:var(--ok)"></i>assistance autorisée</span><span><i style="--c:var(--bad)"></i>barrière horaire</span>'+(R.night ? '<span><i style="--c:var(--line2)"></i>nuit (scénario choisi)</span>' : '')+(R.forts ? '<span>🏰 fort</span>' : ''))+'</div>'+
     '<p class="muted small" style="margin-top:6px">'+(gm ? 'Pente moyenne sur 100 m, en montée comme en descente. ' : '')+'Touchez ou survolez le profil ou la trace pour lire altitude, dénivelé cumulé et heure estimée. Scénario choisi : '+esc(s.n)+', arrivée en '+dur(s.t)+'.</p></div>';
   /* tableau des postes */
-  var prev = null, hasOrg = R.pts.some(function(q){ return q.org; });
+  var prev = null, hasOrg = R.pts.some(function(q){ return q.org; }), ncol = 6 + (hasOrg ? 1 : 0);
   var rows = R.pts.map(function(q){
-    var eta = tAt(R, s, q.km), d = atMin(R, eta), cm = q.cut ? cutMin(R, q.cut) : null;
-    var seg = prev ? '<span class="num">'+(q.km - prev.km).toFixed(1).replace('.',',')+' km</span> <span class="muted">+'+(q.dp - prev.dp)+' / -'+(q.dm - prev.dm)+'</span>' : '';
+    var eta = tAt(R, s, q.km), d = atMin(R, eta), cm = q.cut ? cutMin(R, q.cut) : null, r = '';
+    if (prev){ var dk = q.km - prev.km, up = q.dp - prev.dp, dn = q.dm - prev.dm, tm = eta - tAt(R, s, prev.km);
+      r += '<tr class="iv"><td class="nm"><span>↓ '+dk.toFixed(1).replace('.',',')+' km</span></td><td colspan="'+(ncol-1)+'"><span class="up">+'+up+'</span> <span class="dn">-'+dn+'</span> <span class="tm">'+dur(tm)+'</span></td></tr>'; }
     var big = q.a || q.type;
-    var r = '<tr class="'+(q.minor ? 'minor' : '')+(big ? ' big' : '')+'"><td class="nm"><b>'+esc(q.n)+'</b>'+(q.a === true ? '<span class="tag2" style="--c:var(--ok)">assistance</span>' : '')+(q.a === false && !q.type ? '' : '')+(q.note ? '<span class="muted">'+esc(q.note)+'</span>' : '')+'</td>'+
-      '<td class="num">'+q.km.toFixed(1).replace('.',',')+'</td><td class="eta">'+(q.type === 'start' ? hm(st) : dhm(R, d))+'</td>'+
-      '<td class="num">'+(q.cut ? esc(q.cut) : '')+'</td><td>'+(cm != null ? margin(cm - eta) : '')+'</td><td class="ico">'+supIcons(q)+'</td>'+
-      '<td class="num">'+q.alt+'</td><td class="num">+'+q.dp+'</td><td class="num">-'+q.dm+'</td><td>'+seg+'</td>'+
-      (hasOrg ? '<td class="num muted">'+(q.org ? esc(q.org[0]) : '')+'</td><td class="num muted">'+(q.org ? esc(q.org[1]) : '')+'</td>' : '')+
-      '<td>'+(q.ll ? '<a href="'+mapsUrl(q.ll)+'" target="_blank" rel="noopener" aria-label="Carte : '+esc(q.n)+'">🗺️</a>' : '')+'</td></tr>';
+    r += '<tr class="'+(q.minor ? 'minor' : '')+(big ? ' big' : '')+'"><td class="nm">'+(q.ll ? '<a href="'+mapsUrl(q.ll)+'" target="_blank" rel="noopener"><b>'+esc(q.n)+'</b></a>' : '<b>'+esc(q.n)+'</b>')+(q.a === true ? '<span class="tag2" style="--c:var(--ok)">assistance</span>' : '')+(q.note ? '<span class="muted">'+esc(q.note)+'</span>' : '')+'</td>'+
+      '<td class="num">'+q.km.toFixed(1).replace('.',',')+'<small>'+q.alt+' m</small></td><td class="eta">'+(q.type === 'start' ? hm(st) : dhm(R, d))+'</td>'+
+      '<td class="num">'+(q.cut ? esc(q.cut)+'<small>'+margin(cm - eta)+'</small>' : '')+'</td><td class="ico">'+supIcons(q)+'</td>'+
+      '<td class="num">+'+q.dp+'<small>-'+q.dm+'</small></td>'+
+      (hasOrg ? '<td class="num muted">'+(q.org ? esc(q.org[0])+'<small>'+esc(q.org[1])+'</small>' : '')+'</td>' : '')+'</tr>';
     prev = q; return r;
   }).join('');
   h += '<div class="card"><div class="eyebrow">Postes</div><h2>Ravitaillements, barrières et passages</h2>'+
-    '<p class="muted small" style="margin-top:4px">💧 eau · 🥤 boissons · 🍌 solide · 🍲 chaud · 🎒 sac d\'allègement · 🛏️ repos. Heure estimée : scénario '+esc(s.n)+'. Marge : avance sur la barrière.'+(hasOrg ? ' 1er et dernier coureur : heures de passage prévues par l\'organisation (UTMB), utiles pour savoir quand un poste ouvre et ferme.' : '')+'</p>'+
-    '<div class="tablebox" style="margin-top:8px"><table class="t rt"><thead><tr><th class="nm">Poste</th><th class="num">km</th><th>Estimé</th><th class="num">Barrière</th><th>Marge</th><th>Ravito</th><th class="num">Alt.</th><th class="num">D+</th><th class="num">D-</th><th>Tronçon</th>'+(hasOrg ? '<th class="num" title="Heure de passage prévue par l\'organisation pour le premier coureur">1er coureur</th><th class="num" title="Heure de passage prévue par l\'organisation pour le dernier coureur">Dernier coureur</th>' : '')+'<th></th></tr></thead><tbody>'+rows+'</tbody></table></div></div>';
+    '<p class="muted small" style="margin-top:4px">💧 eau · 🥤 boissons · 🍌 solide · 🍲 chaud · 🎒 sac d\'allègement · 🛏️ repos. Entre deux postes : distance, dénivelé du tronçon et durée estimée (scénario '+esc(s.n)+'). Sous la barrière : ta marge. Touchez un poste pour l\'ouvrir dans Google Maps.'+(hasOrg ? ' Orga : heures prévues par l\'UTMB pour le premier coureur, et dessous pour le dernier.' : '')+'</p>'+
+    '<div class="tablebox" style="margin-top:8px"><table class="t rt"><thead><tr><th class="nm">Poste</th><th class="num">km<small>alt.</small></th><th>Estimé</th><th class="num">Barrière<small>marge</small></th><th>Ravito</th><th class="num">D+<small>D- cumul</small></th>'+(hasOrg ? '<th class="num">1er<small>dernier</small></th>' : '')+'</tr></thead><tbody>'+rows+'</tbody></table></div></div>';
   /* assistance */
   var plan = R.crewPlan.map(function(n){ var q = R.pts.filter(function(x){ return x.n === n; })[0]; if (!q) return '';
     var ts = R.scen.map(function(x){ return atMin(R, tAt(R, x, q.km)); });
