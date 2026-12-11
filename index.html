@@ -320,6 +320,34 @@ table.rt .eta{font-family:var(--f-mono);color:var(--fg);font-weight:500}
 .prepbars{display:flex;align-items:flex-end;gap:3px;height:70px;margin-top:12px}
 .prepbars i{flex:1;background:var(--c);border-radius:3px 3px 1px 1px;min-height:3px;opacity:.85}
 .prepbars i.now{outline:2px solid var(--fg);outline-offset:1px}
+.prepdates{position:relative;height:16px;margin-top:4px;font-size:10px;color:var(--muted);font-family:var(--f-mono)}
+.prepdates span{position:absolute;top:0;white-space:nowrap;border-left:1px solid var(--line2);padding-left:3px;line-height:14px}
+.prepdates span.race{color:var(--fg);font-weight:700;border:0;padding:0;transform:translateX(-100%)}
+.seg{display:inline-flex;border:1px solid var(--line2);border-radius:10px;overflow:hidden;background:var(--surface);max-width:100%}
+.seg button{font:inherit;font-size:13px;font-weight:600;background:none;border:0;border-left:1px solid var(--line2);color:var(--fg);padding:7px 12px;cursor:pointer;min-height:36px;white-space:nowrap}
+.seg button:first-child{border-left:0}
+.seg button.on{background:var(--accent);color:var(--accent-ink)}
+.seg button small{font-family:var(--f-mono);font-weight:500;opacity:.75;margin-left:4px}
+.jr{margin-top:12px}
+.jn{display:grid;grid-template-columns:18px 1fr auto;gap:8px;align-items:center}
+.jn .d{width:14px;height:14px;border-radius:50%;background:var(--ok);border:3px solid var(--surface);box-shadow:0 0 0 2px var(--ok);margin-left:2px}
+.jn .d.end{background:var(--fg);box-shadow:0 0 0 2px var(--fg)}
+.jn b{font-size:14px}.jn .km{color:var(--muted);font-family:var(--f-mono);font-size:12px;margin-left:6px}
+.jn .w{font-family:var(--f-mono);font-size:12px;text-align:right;white-space:nowrap}.jn .w b{font-size:13px}
+.jl{display:grid;grid-template-columns:18px 1fr;gap:8px;margin:2px 0}
+.jl .ln{border-left:2px dashed var(--line2);margin-left:8px;min-height:28px}
+.jl .ops{display:flex;flex-wrap:wrap;gap:6px;padding:6px 0}
+.jo{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;border:1px solid var(--line2);border-radius:8px;padding:4px 8px;font-size:12px;background:var(--bg)}
+.jo .m{font-size:14px}.jo .t{font-family:var(--f-mono);font-weight:700}.jo .r{color:var(--muted)}
+.jo .g{font-family:var(--f-mono);font-weight:700;color:var(--c)}
+.gear{columns:2 300px;column-gap:24px;margin-top:10px}.gear>div{break-inside:avoid;margin-bottom:12px}
+.gear h3{font-size:13px;margin:0 0 4px}
+.gear label{display:flex;gap:8px;align-items:flex-start;font-size:13px;padding:4px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.gear label input{margin-top:2px;flex:none}
+.gear label.ok span{color:var(--muted);text-decoration:line-through}
+.gear .no li{color:var(--bad);font-weight:600}
+@media (max-width:640px){.seg button{padding:6px 10px;line-height:1.2}.seg button small{display:block;margin:2px 0 0}.jn{grid-template-columns:18px 1fr}.jn .w{grid-column:2;text-align:left;margin-top:-4px}}
+.gprog{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:8px}.gprog i{display:block;height:100%;background:var(--ok)}
 .rmap{height:440px;margin-top:12px;border-radius:8px;border:1px solid var(--line);overflow:hidden;z-index:0;background:var(--sunk)}
 @media (max-width:640px){.rmap{height:340px}}
 .rmap .leaflet-popup-content{font-family:var(--f-body);font-size:13px;line-height:1.45}
@@ -1020,6 +1048,54 @@ function supText(p){ var t = (p.s||[]).map(function(k){ return SUP[k][1]; }); re
 function mapsUrl(ll){ return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(ll); }
 function margin(m){ var c = m < 30 ? '--bad' : m < 60 ? '--warn' : '--ok'; return '<span class="mg" style="--c:var('+c+')">'+(m < 0 ? '-' : '+')+dur(Math.abs(m))+'</span>'; }
 var raceZoom = {};
+function prepDates(ws, R){
+  var n = ws.length, lm = -1, out = '';
+  ws.forEach(function(w, i){ var d = pd(w.start), last = i === n - 1;
+    if (d.getMonth() !== lm && !last && i < n - 2){ lm = d.getMonth(); out += '<span style="left:'+(i/n*100)+'%">'+esc(fmt(d,{day:'numeric',month:'short'}).replace('.',''))+'</span>'; } });
+  out += '<span class="race" style="left:100%">🏁 '+esc(fmt(raceStart(R),{day:'numeric',month:'short'}).replace('.',''))+'</span>';
+  return '<div class="prepdates">'+out+'</div>';
+}
+function crewJourney(R, s){
+  if (!R.legs) return '';
+  var st = raceStart(R), c0 = st.getHours()*60 + st.getMinutes();
+  function pt(n){ return R.pts.filter(function(x){ return x.n === n; })[0]; }
+  function hhmm(x){ var a = x.split(':'); return +a[0]*60 + +a[1]; }
+  function arrive(o, dep){
+    if (!o.train) return dep + o.t;
+    var tr = o.train, at = dep + tr.drive, clk = ((c0 + at) % 1440 + 1440) % 1440, f = hhmm(tr.first), l = hhmm(tr.last), wait = 0;
+    if (clk > l) wait = 1440 - clk + f; else if (clk < f) wait = f - clk;
+    o._wait = wait; return at + wait + tr.ride + tr.after;
+  }
+  function node(q, end){ var ts = R.scen.map(function(x){ return atMin(R, tAt(R, x, q.km)); }), di = R.scen.indexOf(R.scen.filter(function(x){ return x.def; })[0]);
+    var w = q.type === 'start' ? '<b>'+dhm(R, st)+'</b> départ' : dhm(R, ts[0])+' · <b>'+dhm(R, ts[di])+'</b> · '+dhm(R, ts[ts.length-1]);
+    return '<div class="jn"><span class="d'+(end ? ' end' : '')+'"></span><div><b>'+esc(q.n)+'</b><span class="km">km '+q.km.toFixed(1).replace('.',',')+'</span></div><div class="w">'+w+'</div></div>'; }
+  var h = '', first = pt(R.legs[0].from);
+  if (!first) return '';
+  h += node(first, false);
+  R.legs.forEach(function(L, i){
+    var A = pt(L.from), B = pt(L.to); if (!A || !B) return;
+    var dep = (A.type === 'start' ? 0 : tAt(R, s, A.km)) + 10, eta = tAt(R, s, B.km);
+    var ops = L.opts.map(function(o){ var o2 = {}; for (var k in o) o2[k] = o[k]; var arr = arrive(o2, dep), mg = eta - arr;
+      var c = mg >= 30 ? 'var(--ok)' : (mg >= 0 ? 'var(--warn)' : 'var(--bad)');
+      return '<span class="jo" style="--c:'+c+'"><span class="m">'+o.m+'</span><span class="t">'+dur(o.t)+'</span><span class="r">'+esc(o.d)+(o2._wait ? ', attente train '+dur(o2._wait) : '')+'</span><span class="g">'+(mg >= 0 ? 'là '+dur(mg)+' avant' : 'arrive '+dur(-mg)+' trop tard')+'</span></span>'; }).join('');
+    h += '<div class="jl"><span class="ln"></span><div class="ops">'+ops+'</div></div>' + node(B, i === R.legs.length - 1);
+  });
+  return '<div class="eyebrow" style="margin-top:16px">Trajets de l\'assistance</div>'+
+    '<p class="muted small" style="margin-top:4px">Fenêtre de passage : rapide · <b>cible</b> · prudent. Pour chaque trajet, départ 10 min après le passage du coureur (scénario '+esc(s.n)+'), puis avance de l\'équipe sur son arrivée au point suivant.</p>'+
+    '<div class="jr">'+h+'</div>'+(R.legNote ? '<p class="muted small" style="margin-top:8px">'+esc(R.legNote)+'</p>' : '');
+}
+function gearCard(R){
+  var ck = LS.get('gear_'+R.id, {}), tot = 0, ok = 0;
+  var g = R.gear.map(function(b, bi){
+    if (b.no) return '<div class="no"><h3>⛔ '+esc(b.h)+'</h3><ul>'+b.li.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join('')+'</ul></div>';
+    return '<div><h3>'+esc(b.h)+'</h3>'+b.li.map(function(x, i){ var k = bi+'_'+i, on = !!ck[k]; tot++; if (on) ok++;
+      return '<label class="'+(on ? 'ok' : '')+'"><input type="checkbox" data-gear="'+R.id+'" data-gk="'+k+'"'+(on ? ' checked' : '')+'><span>'+esc(x)+'</span></label>'; }).join('')+'</div>';
+  }).join('');
+  return '<div class="card" id="gear-'+R.id+'"><div class="profhead"><div><div class="eyebrow">Données pratiques</div><h2>Matériel obligatoire</h2></div><button type="button" class="btn small" data-gearreset="'+R.id+'">Tout décocher</button></div>'+
+    (R.gearNote ? '<p class="muted small" style="margin-top:4px">'+esc(R.gearNote)+'</p>' : '')+
+    '<div class="gprog"><i style="width:'+(tot ? ok/tot*100 : 0)+'%"></i></div><p class="muted small" style="margin-top:4px">'+ok+' / '+tot+' prêts. Cochez au fil de la préparation du sac, la liste reste mémorisée sur cet appareil.</p>'+
+    '<div class="gear">'+g+'</div></div>';
+}
 function renderRace(id){
   var R = RC[id], el = document.getElementById('v-'+id); if (!R || !el) return;
   var s = scenOf(R), p = prepRace(R), st = raceStart(R), days = Math.round((pd(R.start.slice(0,10)) - today) / 864e5);
@@ -1041,15 +1117,15 @@ function renderRace(id){
   /* profil et carte */
   var rv = LS.get('rview', 'both'), gm = LS.get('rgrad', false);
   h += '<div class="card"><div class="profhead"><div><div class="eyebrow">Parcours</div><h2>Profil, carte, postes et barrières</h2></div><button type="button" class="btn small" data-rz="'+id+'"'+(rv === 'map' ? ' hidden' : '')+'>'+(raceZoom[id] ? 'Réduire' : 'Agrandir')+'</button></div>'+
-    '<div class="scenbar" style="margin-top:10px"><div class="chips">'+[['prof','Profil'],['map','Carte'],['both','Les deux']].map(function(v){ return '<span class="chip solo'+(v[0] === rv ? ' primary' : '')+'"><button type="button" data-rview="'+v[0]+'" data-rid="'+id+'">'+v[1]+'</button></span>'; }).join('')+'</div>'+
+    '<div class="scenbar" style="margin-top:10px"><div class="seg" role="group" aria-label="Affichage">'+[['prof','Profil'],['map','Carte'],['both','Les deux']].map(function(v){ return '<button type="button" class="'+(v[0] === rv ? 'on' : '')+'" aria-pressed="'+(v[0] === rv)+'" data-rview="'+v[0]+'" data-rid="'+id+'">'+v[1]+'</button>'; }).join('')+'</div>'+
     '<label class="minibox" style="margin:0"><input type="checkbox" data-rgrad="'+id+'"'+(gm ? ' checked' : '')+'> Couleurs de pente</label></div>'+
-    '<div class="scenbar" style="margin-top:8px"><div class="chips">'+R.scen.map(function(x){ return '<span class="chip solo'+(x.k === s.k ? ' primary' : '')+'"><button type="button" data-scen="'+x.k+'" data-rid="'+id+'">'+esc(x.n)+'<small>'+dur(x.t)+'</small></button></span>'; }).join('')+'</div></div>'+
+    '<div class="scenbar" style="margin-top:8px;justify-content:flex-start;gap:10px"><span class="muted small">Scénario</span><div class="seg" role="group" aria-label="Scénario">'+R.scen.map(function(x){ return '<button type="button" class="'+(x.k === s.k ? 'on' : '')+'" aria-pressed="'+(x.k === s.k)+'" data-scen="'+x.k+'" data-rid="'+id+'">'+esc(x.n)+'<small>'+dur(x.t)+'</small></button>'; }).join('')+'</div></div>'+
     '<div class="rmap" id="map-'+id+'"'+(rv === 'prof' ? ' hidden' : '')+'></div>'+
     '<div class="profwrap"'+(rv === 'map' ? ' hidden' : '')+'><div class="profbox" id="pf-'+id+'"></div><div class="ptip" id="tip-'+id+'" hidden></div></div>'+
     '<div class="plegend">'+(gm ? GRAD.map(function(g){ return '<span><i style="--c:'+g[1]+'"></i>'+g[2]+'</span>'; }).join('') : '<span><i style="--c:var(--warn)"></i>ravito solide</span><span><i style="--c:var(--k-z2)"></i>boissons ou eau</span><span><i style="--c:var(--ok)"></i>assistance autorisée</span><span><i style="--c:var(--bad)"></i>barrière horaire</span>'+(R.night ? '<span><i style="--c:var(--line2)"></i>nuit (scénario choisi)</span>' : '')+(R.forts ? '<span>🏰 fort</span>' : ''))+'</div>'+
     '<p class="muted small" style="margin-top:6px">'+(gm ? 'Pente moyenne sur 100 m, en montée comme en descente. ' : '')+'Touchez ou survolez le profil ou la trace pour lire altitude, dénivelé cumulé et heure estimée. Scénario choisi : '+esc(s.n)+', arrivée en '+dur(s.t)+'.</p></div>';
   /* tableau des postes */
-  var prev = null;
+  var prev = null, hasOrg = R.pts.some(function(q){ return q.org; });
   var rows = R.pts.map(function(q){
     var eta = tAt(R, s, q.km), d = atMin(R, eta), cm = q.cut ? cutMin(R, q.cut) : null;
     var seg = prev ? '<span class="num">'+(q.km - prev.km).toFixed(1).replace('.',',')+' km</span> <span class="muted">+'+(q.dp - prev.dp)+' / -'+(q.dm - prev.dm)+'</span>' : '';
@@ -1058,20 +1134,20 @@ function renderRace(id){
       '<td class="num">'+q.km.toFixed(1).replace('.',',')+'</td><td class="eta">'+(q.type === 'start' ? hm(st) : dhm(R, d))+'</td>'+
       '<td class="num">'+(q.cut ? esc(q.cut) : '')+'</td><td>'+(cm != null ? margin(cm - eta) : '')+'</td><td class="ico">'+supIcons(q)+'</td>'+
       '<td class="num">'+q.alt+'</td><td class="num">+'+q.dp+'</td><td class="num">-'+q.dm+'</td><td>'+seg+'</td>'+
-      (R.id === 'wild' ? '<td class="num muted">'+(q.org ? esc(q.org[0])+' · '+esc(q.org[1]) : '')+'</td>' : '')+
+      (hasOrg ? '<td class="num muted">'+(q.org ? esc(q.org[0]) : '')+'</td><td class="num muted">'+(q.org ? esc(q.org[1]) : '')+'</td>' : '')+
       '<td>'+(q.ll ? '<a href="'+mapsUrl(q.ll)+'" target="_blank" rel="noopener" aria-label="Carte : '+esc(q.n)+'">🗺️</a>' : '')+'</td></tr>';
     prev = q; return r;
   }).join('');
   h += '<div class="card"><div class="eyebrow">Postes</div><h2>Ravitaillements, barrières et passages</h2>'+
-    '<p class="muted small" style="margin-top:4px">💧 eau · 🥤 boissons · 🍌 solide · 🍲 chaud · 🎒 sac d\'allègement · 🛏️ repos. Heure estimée : scénario '+esc(s.n)+'. Marge : avance sur la barrière.</p>'+
-    '<div class="tablebox" style="margin-top:8px"><table class="t rt"><thead><tr><th class="nm">Poste</th><th class="num">km</th><th>Estimé</th><th class="num">Barrière</th><th>Marge</th><th>Ravito</th><th class="num">Alt.</th><th class="num">D+</th><th class="num">D-</th><th>Tronçon</th>'+(R.id === 'wild' ? '<th class="num">Orga : 1er · dernier</th>' : '')+'<th></th></tr></thead><tbody>'+rows+'</tbody></table></div></div>';
+    '<p class="muted small" style="margin-top:4px">💧 eau · 🥤 boissons · 🍌 solide · 🍲 chaud · 🎒 sac d\'allègement · 🛏️ repos. Heure estimée : scénario '+esc(s.n)+'. Marge : avance sur la barrière.'+(hasOrg ? ' 1er et dernier coureur : heures de passage prévues par l\'organisation (UTMB), utiles pour savoir quand un poste ouvre et ferme.' : '')+'</p>'+
+    '<div class="tablebox" style="margin-top:8px"><table class="t rt"><thead><tr><th class="nm">Poste</th><th class="num">km</th><th>Estimé</th><th class="num">Barrière</th><th>Marge</th><th>Ravito</th><th class="num">Alt.</th><th class="num">D+</th><th class="num">D-</th><th>Tronçon</th>'+(hasOrg ? '<th class="num" title="Heure de passage prévue par l\'organisation pour le premier coureur">1er coureur</th><th class="num" title="Heure de passage prévue par l\'organisation pour le dernier coureur">Dernier coureur</th>' : '')+'<th></th></tr></thead><tbody>'+rows+'</tbody></table></div></div>';
   /* assistance */
   var plan = R.crewPlan.map(function(n){ var q = R.pts.filter(function(x){ return x.n === n; })[0]; if (!q) return '';
     var ts = R.scen.map(function(x){ return atMin(R, tAt(R, x, q.km)); });
     return '<tr><td class="nm"><b>'+esc(q.n)+'</b></td><td class="num">'+q.km.toFixed(1).replace('.',',')+'</td><td class="eta">'+dhm(R, ts[0])+'</td><td class="eta"><b>'+dhm(R, ts[R.scen.indexOf(R.scen.filter(function(x){ return x.def; })[0])])+'</b></td><td class="eta">'+dhm(R, ts[ts.length-1])+'</td><td class="small">'+esc(supText(q))+'</td></tr>'; }).join('');
   h += '<div class="card"><div class="eyebrow">Pour l\'équipe d\'assistance</div><h2>Où et quand le retrouver</h2>'+
     '<div class="tablebox" style="margin-top:10px"><table class="t rt"><thead><tr><th class="nm">Point</th><th class="num">km</th>'+R.scen.map(function(x){ return '<th>'+esc(x.n)+'</th>'; }).join('')+'<th>Sur place</th></tr></thead><tbody>'+plan+'</tbody></table></div>'+
-    '<p class="muted small" style="margin-top:6px">Fenêtre de passage entre le scénario rapide et le prudent : arriver au début de la fenêtre, suivre le direct pour affiner.</p>'+
+    '<p class="muted small" style="margin-top:6px">Fenêtre de passage entre le scénario rapide et le prudent : arriver au début de la fenêtre, suivre le direct pour affiner.</p>'+crewJourney(R, s)+
     '<div class="blocks" style="margin-top:12px">'+R.crew.map(function(b){ return '<div><h3>'+esc(b.h)+'</h3><ul>'+b.li.map(function(x){ return '<li>'+x+'</li>'; }).join('')+'</ul></div>'; }).join('')+'</div></div>';
   /* lecture coach + infos */
   var cl = climbsOf(R, 1), dl = climbsOf(R, -1);
@@ -1082,13 +1158,14 @@ function renderRace(id){
     '<div class="eyebrow" style="margin-top:14px">Montées principales</div><div class="clist">'+cl.map(function(c){ return cItem(c, true); }).join('')+'</div>'+
     '<div class="eyebrow" style="margin-top:14px">Descentes principales</div><div class="clist">'+dl.map(function(c){ return cItem(c, false); }).join('')+'</div></div>'+
     '<div class="card"><div class="eyebrow">Infos coureur</div><h2>Règlement et logistique</h2><div class="blocks" style="margin-top:8px">'+R.info.map(function(b){ return '<div><h3>'+esc(b.h)+'</h3><ul>'+b.li.map(function(x){ return '<li>'+x+'</li>'; }).join('')+'</ul></div>'; }).join('')+'</div></div></div>';
+  if (R.gear) h += gearCard(R);
   /* préparation : semaines du plan qui mènent à cette course */
   var ws = W.filter(function(w){ return R.prep.indexOf(w.phase) > -1; });
   if (ws.length){
     var mx = Math.max.apply(null, ws.map(function(w){ return w.h; })), cw = W[CUR];
     var ph = []; ws.forEach(function(w){ var l = ph[ph.length-1]; if (l && l.k === w.phase) l.ws.push(w); else ph.push({ k: w.phase, ws: [w] }); });
     h += '<div class="card" style="--c:var(--ph-'+R.phase+')"><div class="eyebrow">Préparation</div><h2>Les '+ws.length+' semaines qui mènent à la course</h2>'+
-      '<div class="prepbars">'+ws.map(function(w){ return '<i data-gow="'+W.indexOf(w)+'" title="S'+w.n+' · '+hh(w.h)+' · +'+w.dp+'" style="--c:var(--ph-'+w.phase+');height:'+Math.max(4, w.h/mx*100)+'%;cursor:pointer"'+(w === cw ? ' class="now"' : '')+'></i>'; }).join('')+'</div>'+
+      '<div class="prepbars">'+ws.map(function(w){ return '<i data-gow="'+W.indexOf(w)+'" title="S'+w.n+' · '+hh(w.h)+' · +'+w.dp+'" style="--c:var(--ph-'+w.phase+');height:'+Math.max(4, w.h/mx*100)+'%;cursor:pointer"'+(w === cw ? ' class="now"' : '')+'></i>'; }).join('')+'</div>'+prepDates(ws, R)+
       '<div class="phaselist" style="margin-top:12px">'+ph.map(function(g){ var a = g.ws[0], b = g.ws[g.ws.length-1], e = pd(b.start); e.setDate(e.getDate()+6);
         return '<div class="phase" style="--c:var(--ph-'+g.k+')"><span class="bar"></span><div><b>'+esc(P[g.k].name)+'</b> <span class="when">S'+a.n+(b !== a ? ' à S'+b.n : '')+' · '+esc(fmt(pd(a.start)))+' au '+esc(fmt(e))+' · '+hh(g.ws.reduce(function(t, w){ return t + w.h; }, 0))+' · +'+g.ws.reduce(function(t, w){ return t + w.dp; }, 0)+' m</span><p class="muted small">'+esc(P[g.k].desc)+'</p></div></div>'; }).join('')+'</div>'+
       '<div class="note" style="--c:var(--ph-'+R.phase+')">Plan de course détaillé (allures, FC et nutrition par tronçon) : à construire ici en fin de spécifique, comme pour la Renarde.</div></div>';
@@ -1210,10 +1287,14 @@ function drawMap(R){
   });
 }
 document.addEventListener('click', function(e){
+  var gr = e.target.closest('[data-gearreset]'); if (gr){ LS.set('gear_'+gr.dataset.gearreset, {}); var yg = window.scrollY; renderRace(gr.dataset.gearreset); window.scrollTo(0, yg); return; }
   var v = e.target.closest('[data-rview]'); if (v){ LS.set('rview', v.dataset.rview); var yv = window.scrollY; renderRace(v.dataset.rid); window.scrollTo(0, yv); return; }
   var b = e.target.closest('[data-scen]'); if (b){ LS.set('scen_'+b.dataset.rid, b.dataset.scen); var y = window.scrollY; renderRace(b.dataset.rid); window.scrollTo(0, y); return; }
   var z = e.target.closest('[data-rz]'); if (z){ raceZoom[z.dataset.rz] = !raceZoom[z.dataset.rz]; z.textContent = raceZoom[z.dataset.rz] ? 'Réduire' : 'Agrandir'; drawProfile(RC[z.dataset.rz]); }
 });
+document.addEventListener('change', function(e){ var gk = e.target.closest('[data-gear]'); if (gk){ var id = gk.dataset.gear, ck = LS.get('gear_'+id, {}); if (gk.checked) ck[gk.dataset.gk] = 1; else delete ck[gk.dataset.gk]; LS.set('gear_'+id, ck);
+  gk.parentNode.className = gk.checked ? 'ok' : ''; var box = document.getElementById('gear-'+id), all = box.querySelectorAll('[data-gear]'), n = box.querySelectorAll('[data-gear]:checked').length;
+  box.querySelector('.gprog i').style.width = (n/all.length*100)+'%'; box.querySelector('.gprog + p').firstChild.textContent = n+' / '+all.length+' prêts. Cochez au fil de la préparation du sac, la liste reste mémorisée sur cet appareil.'; return; } });
 document.addEventListener('change', function(e){ var c = e.target.closest('[data-rgrad]'); if (c){ LS.set('rgrad', c.checked); var y = window.scrollY; renderRace(c.dataset.rgrad); window.scrollTo(0, y); } });
 var rzT; window.addEventListener('resize', function(){ clearTimeout(rzT); rzT = setTimeout(function(){ if (cur === 'forts' || cur === 'wild') drawProfile(RC[cur]); }, 150); });
 

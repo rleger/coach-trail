@@ -166,6 +166,82 @@ for q in FORTS["pts"]:
     q["dp"],q["dm"]=FD.get(q["n"],(0,0))
 WD=[(0,0),(942,209),(998,1117),(1985,1146),(2047,2374),(2606,2376),(3258,2378),(3258,2654),(3258,3064),(3381,3549),(3845,3610),(4338,3862),(4446,3993),(4450,4882),(5008,4922),(5991,4942),(6232,4942),(6289,5360),(6320,6041),(6597,6595)]
 for q,(a,b) in zip(WILD["pts"],WD): q["dp"],q["dm"]=a,b
+FORTS["badges"]=[b for b in FORTS["badges"]]
+WILD["badges"]=[b for b in WILD["badges"] if not b.startswith("Inscrit")]
+for R in (FORTS,WILD): R["info"]=[b for b in R["info"] if not b["h"].startswith("Matériel")]
+FORTS["gear"]=[
+ {"h":"Obligatoire","li":[
+  "Système d'hydratation rempli : 1 L minimum (1,5 L conseillé)",
+  "Réserve alimentaire",
+  "Sifflet",
+  "Couverture de survie",
+  "Gobelet ou contenant personnel (aucun gobelet aux ravitos)"]},
+ {"h":"Selon la météo","li":["Vêtement de pluie si le plan météo est déclenché (annonce à J-2)"]},
+ {"h":"Interdit","li":["Bâtons"],"no":True},
+ {"h":"Papiers","li":["Licence FFA ou PPS enregistré","Carte de retrait du dossard (mail quelques jours avant)","Pièce d'identité"]}
+]
+WILD["gear"]=[
+ {"h":"Kit de base","li":[
+  "Sac (ou portage permettant d'y fixer la puce de chronométrage)",
+  "Smartphone allumé en permanence, réseau suisse, LiveTrail installé et activé (mode avion interdit) ; batterie de secours fortement conseillée",
+  "Gobelet personnel 15 cl minimum (bidon ou flasque à bouchon refusés)",
+  "Réserve d'eau 1 L minimum",
+  "2 lampes en état de marche, avec piles ou batteries de rechange pour chacune (200 lumens ou plus conseillés pour la principale)",
+  "Couverture de survie 1,40 × 2 m minimum",
+  "Sifflet",
+  "Bande élastique adhésive 100 × 6 cm minimum",
+  "Réserve alimentaire (conseil : 800 kcal, soit 2 gels et 2 barres de 65 g)",
+  "Pantalon ou collant long, ou collant et chaussettes couvrant entièrement les jambes",
+  "Veste imperméable et respirante avec capuche d'origine, coutures soudées (conseil : 10 000 Schmerber, RET inférieur à 13)",
+  "Seconde couche chaude manches longues 180 g minimum (homme, taille M), ou sous-vêtement chaud 110 g minimum et coupe-vent déperlant",
+  "Pièce d'identité"]},
+ {"h":"Kit temps chaud (si l'organisation le déclenche)","li":[
+  "Lunettes de soleil",
+  "Casquette saharienne ou équivalent couvrant tête et nuque",
+  "Crème solaire (FPS 50 conseillé)",
+  "Réserve d'eau 2 L minimum"]},
+ {"h":"Kit temps froid (si l'organisation le déclenche)","li":[
+  "Troisième couche chaude (type doudoune)",
+  "Lunettes de protection (une paire photochromique peut servir aux deux kits)",
+  "Bonnet",
+  "Gants chauds et imperméables",
+  "Surpantalon imperméable (en plus du collant du kit de base)",
+  "Chaussures de trail robustes et fermées (minimalistes ou ultralégères refusées)"]},
+ {"h":"Conseillé par l'organisation","li":[
+  "Bâtons (terrain gras, pluie, neige)",
+  "Bol et couverts réutilisables (aucun ustensile aux postes)",
+  "Vêtements chauds de rechange",
+  "Anti-frottement",
+  "Billet de 20 CHF",
+  "Couteau ou ciseaux pour la bande adhésive",
+  "Nécessaire de couture"],"opt":True}
+]
+WILD["gearNote"]="Tout le matériel est porté pendant toute la course, contrôlable à tout moment. Le kit chaud ou froid est annoncé avant le retrait des dossards."
+FORTS["gearNote"]="Matériel à présenter sur demande avant le départ, pendant la course et à l'arrivée."
+# trajets de l'équipe d'assistance : t en minutes, approximations à vérifier
+WILD["legs"]=[
+ {"from":"Crans-Montana","to":"Leukerbad","opts":[{"m":"🚗","t":50,"d":"par Sierre et Leuk"}]},
+ {"from":"Leukerbad","to":"Kandersteg","opts":[
+   {"m":"🚗🚆","t":66,"d":"train-auto du Lötschberg à Goppenstein","train":{"drive":45,"first":"05:15","last":"23:06","ride":16,"after":5}},
+   {"m":"🚗","t":180,"d":"par Berne, Spiez et Frutigen"}]},
+ {"from":"Kandersteg","to":"Adelboden","opts":[{"m":"🚗","t":45,"d":"par Frutigen"}]},
+ {"from":"Adelboden","to":"Lenk","opts":[{"m":"🚗","t":90,"d":"par Frutigen et Spiez (Hahnenmoos fermé)"}]},
+ {"from":"Lenk","to":"Barrage de Tseuzier","opts":[
+   {"m":"🚗🚆","t":180,"d":"par Spiez, train-auto du Lötschberg, Sion et Ayent","train":{"drive":85,"first":"05:15","last":"23:06","ride":16,"after":80}},
+   {"m":"🚗","t":195,"d":"par le col du Pillon, Aigle et Sion"}]},
+ {"from":"Barrage de Tseuzier","to":"Arrivée, Crans-Montana","opts":[{"m":"🚗","t":35,"d":"par Ayent"}]}
+]
+FORTS["legs"]=[
+ {"from":"Besançon, La Rodia","to":"Bregille","opts":[{"m":"🚶","t":25,"d":"montée à pied depuis La Rodia"}]},
+ {"from":"Bregille","to":"Montfaucon","opts":[{"m":"🚗","t":20,"d":"par Morre ou Chalezeule"}]},
+ {"from":"Montfaucon","to":"Avanne","opts":[{"m":"🚗","t":30,"d":"par la rocade"}]},
+ {"from":"Avanne","to":"Pont de Beure","opts":[{"m":"🚗","t":10,"d":"le long du Doubs"}]},
+ {"from":"Pont de Beure","to":"Chaudanne","opts":[{"m":"🚗","t":15,"d":"par Velotte"}]},
+ {"from":"Chaudanne","to":"Citadelle","opts":[{"m":"🚶","t":25,"d":"à pied par le centre"},{"m":"🚗","t":12,"d":"parking Trois-Châtels"}]},
+ {"from":"Citadelle","to":"Arrivée, La Rodia","opts":[{"m":"🚶","t":20,"d":"à pied, descente vers le Doubs"}]}
+]
+FORTS["legNote"]="Temps de trajet estimés, à vérifier sur place : routes fermées et parkings sont annoncés dans le programme à J-7."
+WILD["legNote"]="Temps de trajet estimés, à vérifier sur CFF/SBB et Google Maps. Le train-auto Goppenstein vers Kandersteg ne circule pas la nuit (dernier 23h06, premier 5h15)."
 WILD["crewPlan"]=["Leukerbad","Kandersteg","Adelboden","Lenk","Barrage de Tseuzier","Arrivée, Crans-Montana"]
 FORTS["crewPlan"]=["Bregille","Avanne","Pont de Beure","Chaudanne","Citadelle","Arrivée, La Rodia"]
 open(OUT,'w').write("/* Courses objectifs : profils, postes, infos assistance. Données officielles des organisateurs, relevées le 11/12/2026. */\nwindow.RACES = "+json.dumps({"forts":FORTS,"wild":WILD},ensure_ascii=False,separators=(',',':'))+";\n")
