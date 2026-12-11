@@ -334,6 +334,12 @@ table.rt .eta{font-family:var(--f-mono);color:var(--fg);font-weight:500}
 .jn .d.end{background:var(--fg);box-shadow:0 0 0 2px var(--fg)}
 .jn b{font-size:14px}.jn .km{color:var(--muted);font-family:var(--f-mono);font-size:12px;margin-left:6px}
 .jn .w{font-family:var(--f-mono);font-size:12px;text-align:right;white-space:nowrap}.jn .w b{font-size:13px}
+.jn.as{background:color-mix(in srgb,var(--ok) 12%,transparent);border-radius:8px;padding:6px 6px 6px 0;margin-left:-0px}
+.jn.as b{font-size:15px}
+.jn.opt .d{background:var(--surface);box-shadow:0 0 0 2px var(--line2)}
+.jn.opt b{color:var(--muted);font-weight:600}
+.tag2.opt{--c:var(--line2);color:var(--muted)}
+.jn .tag2{margin-left:6px;vertical-align:1px}
 .jl{display:grid;grid-template-columns:18px 1fr;gap:8px;margin:2px 0}
 .jl .ln{border-left:2px dashed var(--line2);margin-left:8px;min-height:28px}
 .jl .ops{display:flex;flex-wrap:wrap;gap:6px;padding:6px 0}
@@ -1068,7 +1074,8 @@ function crewJourney(R, s){
   }
   function node(q, end){ var ts = R.scen.map(function(x){ return atMin(R, tAt(R, x, q.km)); }), di = R.scen.indexOf(R.scen.filter(function(x){ return x.def; })[0]);
     var w = q.type === 'start' ? '<b>'+dhm(R, st)+'</b> départ' : dhm(R, ts[0])+' · <b>'+dhm(R, ts[di])+'</b> · '+dhm(R, ts[ts.length-1]);
-    return '<div class="jn"><span class="d'+(end ? ' end' : '')+'"></span><div><b>'+esc(q.n)+'</b><span class="km">km '+q.km.toFixed(1).replace('.',',')+'</span></div><div class="w">'+w+'</div></div>'; }
+    var as = q.a === true && q.type !== 'finish', tg = q.type ? '' : (as ? '<span class="tag2" style="--c:var(--ok)">assistance</span>' : '<span class="tag2 opt">optionnel</span>');
+    return '<div class="jn'+(as ? ' as' : (q.type ? '' : ' opt'))+'"><span class="d'+(end ? ' end' : '')+'"></span><div><b>'+esc(q.n)+'</b><span class="km">km '+q.km.toFixed(1).replace('.',',')+'</span>'+tg+'</div><div class="w">'+w+'</div></div>'; }
   var h = '', first = pt(R.legs[0].from);
   if (!first) return '';
   h += node(first, false);
@@ -1081,7 +1088,7 @@ function crewJourney(R, s){
     h += '<div class="jl"><span class="ln"></span><div class="ops">'+ops+'</div></div>' + node(B, i === R.legs.length - 1);
   });
   return '<div class="eyebrow" style="margin-top:16px">Trajets de l\'assistance</div>'+
-    '<p class="muted small" style="margin-top:4px">Fenêtre de passage : rapide · <b>cible</b> · prudent. Pour chaque trajet, départ 10 min après le passage du coureur (scénario '+esc(s.n)+'), puis avance de l\'équipe sur son arrivée au point suivant.</p>'+
+    '<p class="muted small" style="margin-top:4px">'+(R.pts.some(function(q){ return q.a === true && q.type !== 'finish'; }) ? '<b style="color:var(--ok)">Assistance</b> : arrêts où l\'équipe peut te ravitailler, à assurer. <b>Optionnel</b> : simple point d\'encouragement, sans assistance, à faire seulement si le timing le permet. ' : '<b>Optionnel</b> : pas d\'assistance officielle confirmée pour l\'instant (règles avec le programme 2027), tous les points sont des passages d\'encouragement. ')+'Fenêtre de passage : rapide · <b>cible</b> · prudent. Pour chaque trajet, départ 10 min après le passage du coureur (scénario '+esc(s.n)+'), puis avance de l\'équipe sur son arrivée au point suivant.</p>'+
     '<div class="jr">'+h+'</div>'+(R.legNote ? '<p class="muted small" style="margin-top:8px">'+esc(R.legNote)+'</p>' : '');
 }
 function gearCard(R){
