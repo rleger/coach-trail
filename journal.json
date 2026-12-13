@@ -56,6 +56,10 @@
   "mat_box": {
    "v": true,
    "t": 1796997019500
+  },
+  "w4d4i0": {
+   "v": true,
+   "t": 1797162507339
   }
  },
  "renfo": {
@@ -801,6 +805,19 @@
    "ef": 67.8,
    "note": "Hors boucle maison (460 m, descente à 250 m, remontée). Renfo jambes le matin. FC trop haute à allure facile : plat GAP 5:45 à FC 154 (EF plat 67,8 contre 76,4 le 05/12 et 78,6 le 10/11), descente km 4-6 à FC 149-155. Remontée finale +180 m à FC 169, max 181. Zones labo : 82 % Z3 ; avec SV1 152 : 61 % au-dessus. Ceinture, ZoneSense sans contraste (même valeur en descente et en montée), inexploitable. Comptée comme la SL de la semaine.",
    "t": 1796994983143
+  },
+  "r20261212": {
+   "id": "r20261212",
+   "date": "2026-12-12",
+   "title": "Sortie en famille avec allers-retours",
+   "min": 54,
+   "km": 8.1,
+   "dp": 224,
+   "hr": 136,
+   "gap": "6:04",
+   "ef": null,
+   "note": "Footing facile de la semaine allégée. 61 min au total dont ~12 min d'arrêts ou de marche (allers-retours avec la famille). 76 % sous 146, 93 % sous 152, max 166 en côte. Montée >8 % : GAP 4:21 à FC 142 ; plat : GAP 6:13 à FC 139 (allure famille, EF non comparable). Découplage 3,3 % non interprétable (stop and go). Sans ceinture (ZoneSense vide). FC redevenue normale après le 11/12 : la fatigue du renfo n'a pas traîné.",
+   "t": 1797162507339
   }
  },
  "moves": {
