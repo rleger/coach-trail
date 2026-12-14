@@ -60,6 +60,10 @@
   "w4d4i0": {
    "v": true,
    "t": 1797162507339
+  },
+  "w5d4i0": {
+   "v": true,
+   "t": 1797281734431
   }
  },
  "renfo": {
@@ -818,6 +822,19 @@
    "ef": null,
    "note": "Footing facile de la semaine allégée. 61 min au total dont ~12 min d'arrêts ou de marche (allers-retours avec la famille). 76 % sous 146, 93 % sous 152, max 166 en côte. Montée >8 % : GAP 4:21 à FC 142 ; plat : GAP 6:13 à FC 139 (allure famille, EF non comparable). Découplage 3,3 % non interprétable (stop and go). Sans ceinture (ZoneSense vide). FC redevenue normale après le 11/12 : la fatigue du renfo n'a pas traîné.",
    "t": 1797162507339
+  },
+  "r20261214": {
+   "id": "r20261214",
+   "date": "2026-12-14",
+   "title": "Boucle maison avec ceinture (test)",
+   "min": 60,
+   "km": 10.1,
+   "dp": 221,
+   "hr": 148,
+   "gap": "5:41",
+   "ef": 69.6,
+   "note": "Test ceinture contre renfo. Boucle km 3,2-6 EF 69,6 (repère 71-72, alerte sous 69), km 6-9 EF 71,9 (repère 76-78). Découplage 2,6 %. FC trop haute pour du Z2 : 35 % sous 146, 69 % sous 152, max 164. Plat GAP 5:45 à FC 147. Ceinture : ZoneSense 76 % aérobie, 24 % anaérobie, seuil aérobie estimé 138,5 (un seul point, non retenu). Conclusion : le 11/12 venait surtout du renfo ; la ceinture lit peut-être 1 à 2 % plus haut, à confirmer.",
+   "t": 1797281734431
   }
  },
  "moves": {
