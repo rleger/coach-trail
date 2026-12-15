@@ -64,6 +64,10 @@
   "w5d4i0": {
    "v": true,
    "t": 1797281734431
+  },
+  "w5d1i0": {
+   "v": true,
+   "t": 1797325939781
   }
  },
  "renfo": {
@@ -835,6 +839,19 @@
    "ef": 69.6,
    "note": "Test ceinture contre renfo. Boucle km 3,2-6 EF 69,6 (repère 71-72, alerte sous 69), km 6-9 EF 71,9 (repère 76-78). Découplage 2,6 %. FC trop haute pour du Z2 : 35 % sous 146, 69 % sous 152, max 164. Plat GAP 5:45 à FC 147. Ceinture : ZoneSense 76 % aérobie, 24 % anaérobie, seuil aérobie estimé 138,5 (un seul point, non retenu). Conclusion : le 11/12 venait surtout du renfo ; la ceinture lit peut-être 1 à 2 % plus haut, à confirmer.",
    "t": 1797281734431
+  },
+  "r20261215": {
+   "id": "r20261215",
+   "date": "2026-12-15",
+   "title": "Côtes 4 × 1'10 (sur 8 prévues), après renfo",
+   "min": 42,
+   "km": 6.6,
+   "dp": 242,
+   "hr": 152,
+   "gap": "5:23",
+   "ef": null,
+   "note": "Renfo 20 min juste avant (FC moy. 118, max 154). Échauffement 25 min en descente vers 245 m (FC 146). 4 rép. sur la même côte ~18 %, 31-32 m de D+ en 65-76 s, VAM 1450-1650 m/h (comme le 01/12), sans baisse de vitesse. FC fin 173-178 contre 165-173 le 01/12 : +5 à 8 bpm pour la même puissance. Arrêt après la 4e, remontée marchée (+40 m, FC 146-158), retour plat en course 10-13 km/h (FC 161-169). Séance clé partielle : 4 sur 8.",
+   "t": 1797325939781
   }
  },
  "moves": {
