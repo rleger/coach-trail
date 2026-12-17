@@ -83,11 +83,11 @@
   },
   "w5d3i0": {
    "v": true,
-   "t": 1797540773263
+   "t": 1797542207058
   },
   "w5d3i1": {
    "v": true,
-   "t": 1797540774581
+   "t": 1797542207058
   }
  },
  "renfo": {
@@ -1042,6 +1042,19 @@
    "ef": null,
    "note": "Renfo 20 min juste avant (FC moy. 118, max 154). Échauffement 25 min en descente vers 245 m (FC 146). 4 rép. sur la même côte ~18 %, 31-32 m de D+ en 65-76 s, VAM 1450-1650 m/h (comme le 01/12), sans baisse de vitesse. FC fin 173-178 contre 165-173 le 01/12 : +5 à 8 bpm pour la même puissance. Arrêt après la 4e, remontée marchée (+40 m, FC 146-158), retour plat en course 10-13 km/h (FC 161-169). Séance clé partielle : 4 sur 8.",
    "t": 1797325939781
+  },
+  "r20261217": {
+   "id": "r20261217",
+   "date": "2026-12-17",
+   "title": "Tapis 20 min avant renfo excentrique",
+   "min": 20,
+   "km": 2.7,
+   "dp": null,
+   "hr": 135,
+   "gap": null,
+   "ef": null,
+   "note": "Vitesse montre 7,9-8,6 km/h (estimation poignet, pente non enregistrée). FC par km : 115, 143, 149, max 154. Appui long (427 ms) : marche rapide ou trot en pente probable. Puis renfo excentrique : step-down 3x8 à 10 kg, chaise 3x45 s à 10 kg, mollets excentriques 3x10 à 10 kg.",
+   "t": 1797542207058
   }
  },
  "moves": {
