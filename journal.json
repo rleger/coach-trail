@@ -756,6 +756,69 @@
      "ex": "mol1"
     }
    ]
+  },
+  "rmxrvxbxyxbqt": {
+   "id": "rmxrvxbxyxbqt",
+   "date": "2026-12-17",
+   "tpl": "B",
+   "mini": false,
+   "name": "Excentrique descente",
+   "rpe": null,
+   "note": "",
+   "t": 1797540633567,
+   "items": [
+    {
+     "sets": [
+      {
+       "r": 8,
+       "kg": 10
+      },
+      {
+       "r": 8,
+       "kg": 10
+      },
+      {
+       "r": 8,
+       "kg": 10
+      }
+     ],
+     "ex": "stepdown"
+    },
+    {
+     "sets": [
+      {
+       "r": 45,
+       "kg": 10
+      },
+      {
+       "r": 45,
+       "kg": 10
+      },
+      {
+       "r": 45,
+       "kg": 10
+      }
+     ],
+     "ex": "chaise"
+    },
+    {
+     "sets": [
+      {
+       "r": 10,
+       "kg": 10
+      },
+      {
+       "r": 10,
+       "kg": 10
+      },
+      {
+       "r": 10,
+       "kg": 10
+      }
+     ],
+     "ex": "molex"
+    }
+   ]
   }
  },
  "notes": {},
