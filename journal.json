@@ -773,7 +773,7 @@
    "name": "Excentrique descente",
    "rpe": null,
    "note": "",
-   "t": 1797540633567,
+   "t": 1797543637554,
    "items": [
     {
      "sets": [
@@ -791,6 +791,23 @@
       }
      ],
      "ex": "stepdown"
+    },
+    {
+     "ex": "stepup",
+     "sets": [
+      {
+       "r": 8,
+       "kg": 10
+      },
+      {
+       "r": 8,
+       "kg": 10
+      },
+      {
+       "r": 8,
+       "kg": 10
+      }
+     ]
     },
     {
      "sets": [
@@ -1049,12 +1066,12 @@
    "title": "Tapis 20 min avant renfo excentrique",
    "min": 20,
    "km": 2.7,
-   "dp": null,
+   "dp": 160,
    "hr": 135,
-   "gap": null,
+   "gap": "~5:20 (estimé)",
    "ef": null,
-   "note": "Vitesse montre 7,9-8,6 km/h (estimation poignet, pente non enregistrée). FC par km : 115, 143, 149, max 154. Appui long (427 ms) : marche rapide ou trot en pente probable. Puis renfo excentrique : step-down 3x8 à 10 kg, chaise 3x45 s à 10 kg, mollets excentriques 3x10 à 10 kg.",
-   "t": 1797542207058
+   "note": "Pente jusqu'à 8 % réglée sur le tapis, non enregistrée par la montre (altitude figée, D+ 0) : D+ ~160 m et GAP ~5:20 estimés pour ~6 % moyen. Vitesse montre 7,9-8,6 km/h (estimation poignet). FC par km : 115, 143, 149, max 154. Puis renfo excentrique : step-down 3x8, step-up 3x8, chaise 3x45 s, mollets excentriques 3x10, tout à 10 kg (gilet).",
+   "t": 1797543637554
   }
  },
  "moves": {
