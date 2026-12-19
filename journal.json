@@ -844,6 +844,69 @@
      "ex": "molex"
     }
    ]
+  },
+  "rmxu9vfg6raos": {
+   "id": "rmxu9vfg6raos",
+   "date": "2026-12-19",
+   "tpl": "B",
+   "mini": false,
+   "name": "Excentrique descente",
+   "rpe": null,
+   "note": "",
+   "t": 1797676041574,
+   "items": [
+    {
+     "sets": [
+      {
+       "r": 10,
+       "kg": 22
+      },
+      {
+       "r": 10,
+       "kg": 22
+      },
+      {
+       "r": 10,
+       "kg": 22
+      }
+     ],
+     "ex": "stepdown"
+    },
+    {
+     "sets": [
+      {
+       "r": 10,
+       "kg": 22
+      },
+      {
+       "r": 10,
+       "kg": 22
+      },
+      {
+       "r": 10,
+       "kg": 22
+      }
+     ],
+     "ex": "molex"
+    },
+    {
+     "sets": [
+      {
+       "r": 10,
+       "kg": 22
+      },
+      {
+       "r": 10,
+       "kg": 22
+      },
+      {
+       "r": 10,
+       "kg": 22
+      }
+     ],
+     "ex": "stepup"
+    }
+   ]
   }
  },
  "notes": {},
