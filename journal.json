@@ -1135,6 +1135,19 @@
    "ef": null,
    "note": "Pente jusqu'à 8 % réglée sur le tapis, non enregistrée par la montre (altitude figée, D+ 0) : D+ ~160 m et GAP ~5:20 estimés pour ~6 % moyen. Vitesse montre 7,9-8,6 km/h (estimation poignet). FC par km : 115, 143, 149, max 154. Puis renfo excentrique : step-down 3x8, step-up 3x8, chaise 3x45 s, mollets excentriques 3x10, tout à 10 kg (gilet).",
    "t": 1797543637554
+  },
+  "r20261219": {
+   "id": "r20261219",
+   "date": "2026-12-19",
+   "title": "Boucle maison après renfo (SL non faite)",
+   "min": 58,
+   "km": 10.1,
+   "dp": 232,
+   "hr": 154,
+   "gap": "5:26",
+   "ef": 69.9,
+   "note": "Renfo excentrique à 22 kg fini 6 min avant. Boucle km 3,2-6 EF 69,9, km 6-9 EF 75,1. Découplage 1,2 %. Trop vite pour du Z2 : GAP 5:26 (lundi 5:41), plat GAP 5:27 à FC 153, 9 % sous 146, 36 % sous 152. Max 169. Remplace la SL 2h15 +700 non faite.",
+   "t": 1797689487311
   }
  },
  "moves": {
