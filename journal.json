@@ -67,7 +67,7 @@
   },
   "w5d1i0": {
    "v": true,
-   "t": 1797325939781
+   "t": 1797763889031
   },
   "w5d1i1": {
    "v": true,
@@ -1148,6 +1148,19 @@
    "ef": 69.9,
    "note": "Renfo excentrique à 22 kg fini 6 min avant. Boucle km 3,2-6 EF 69,9, km 6-9 EF 75,1. Découplage 1,2 %. Trop vite pour du Z2 : GAP 5:26 (lundi 5:41), plat GAP 5:27 à FC 153, 9 % sous 146, 36 % sous 152. Max 169. Remplace la SL 2h15 +700 non faite.",
    "t": 1797689487311
+  },
+  "r20261220": {
+   "id": "r20261220",
+   "date": "2026-12-20",
+   "title": "Footing à deux + côtes 6 × 1'",
+   "min": 42,
+   "km": 5.5,
+   "dp": 259,
+   "hr": 150,
+   "gap": "6:18",
+   "ef": null,
+   "note": "14 min lent avec sa compagne (FC 126). Puis 6 rép. sur une côte ~17 %, 24-28 m de D+ en 57-67 s, VAM ~1450-1650 m/h (comme le 01/12 et le 15/12), FC fin 170-180, max 180 dès la 3e. Retour 13 min à FC 159. Compte comme la séance de côtes de la semaine (6 sur 8, après les 4 du 15/12).",
+   "t": 1797763889031
   }
  },
  "moves": {
