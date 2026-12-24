@@ -907,6 +907,75 @@
      "ex": "stepup"
     }
    ]
+  },
+  "rmy27drdqftoe": {
+   "id": "rmy27drdqftoe",
+   "date": "2026-12-24",
+   "tpl": "",
+   "mini": false,
+   "name": "Renfo",
+   "rpe": null,
+   "note": "",
+   "t": 1798155647177,
+   "items": [
+    {
+     "sets": [
+      {
+       "r": 30,
+       "kg": 0
+      }
+     ],
+     "ex": "pompes"
+    },
+    {
+     "sets": [
+      {
+       "r": 60,
+       "kg": 0
+      }
+     ],
+     "ex": "gainage"
+    },
+    {
+     "sets": [
+      {
+       "r": 20,
+       "kg": 7.5
+      },
+      {
+       "r": 20,
+       "kg": 7.5
+      }
+     ],
+     "ex": "biceps"
+    },
+    {
+     "sets": [
+      {
+       "r": 20,
+       "kg": 12
+      },
+      {
+       "r": 20,
+       "kg": 12
+      }
+     ],
+     "ex": "umwuf16xk"
+    },
+    {
+     "sets": [
+      {
+       "r": 10,
+       "kg": 12
+      },
+      {
+       "r": 10,
+       "kg": 12
+      }
+     ],
+     "ex": "pont"
+    }
+   ]
   }
  },
  "notes": {},
