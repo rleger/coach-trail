@@ -1230,6 +1230,32 @@
    "ef": null,
    "note": "14 min lent avec sa compagne (FC 126). Puis 6 rép. sur une côte ~17 %, 24-28 m de D+ en 57-67 s, VAM ~1450-1650 m/h (comme le 01/12 et le 15/12), FC fin 170-180, max 180 dès la 3e. Retour 13 min à FC 159. Compte comme la séance de côtes de la semaine (6 sur 8, après les 4 du 15/12).",
    "t": 1797763889031
+  },
+  "r20261223": {
+   "id": "r20261223",
+   "date": "2026-12-23",
+   "title": "Mini sortie avec sa fille",
+   "min": 42,
+   "km": 4.6,
+   "dp": 124,
+   "hr": 113,
+   "gap": "8:07",
+   "ef": null,
+   "note": "Récup pure, 93 % sous 132, ~10 min d'arrêts.",
+   "t": 1798155713834
+  },
+  "r20261224": {
+   "id": "r20261224",
+   "date": "2026-12-24",
+   "title": "Boucle maison Z2 (veille de Noël)",
+   "min": 61,
+   "km": 10.1,
+   "dp": 221,
+   "hr": 148,
+   "gap": "5:49",
+   "ef": 65.9,
+   "note": "FEU ORANGE. Boucle km 3,2-6 EF 65,9 (alerte sous 69), km 6-9 EF 71,1 (repère 76-78). Découplage 0,5 %. 31 % sous 146, 67 % sous 152. Plat GAP 5:59 à FC 148 (14/12 : 5:45 à 147). Renfo haut du corps après (pompes, gainage, biceps, tirage, pont 1 jambe).",
+   "t": 1798155713834
   }
  },
  "moves": {
