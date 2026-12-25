@@ -1256,6 +1256,19 @@
    "ef": 65.9,
    "note": "FEU ORANGE. Boucle km 3,2-6 EF 65,9 (alerte sous 69), km 6-9 EF 71,1 (repère 76-78). Découplage 0,5 %. 31 % sous 146, 67 % sous 152. Plat GAP 5:59 à FC 148 (14/12 : 5:45 à 147). Renfo haut du corps après (pompes, gainage, biceps, tirage, pont 1 jambe).",
    "t": 1798155713834
+  },
+  "r20261225": {
+   "id": "r20261225",
+   "date": "2026-12-25",
+   "title": "4 × 4' norvégien + une côte",
+   "min": 63,
+   "km": 11.2,
+   "dp": 154,
+   "hr": 156,
+   "gap": "5:13",
+   "ef": null,
+   "note": "Ceinture. Échauffement 15 min (FC 138). 4 × 4' sur le plat : 1029, 1016, 1047, 1010 m (3:49-3:58/km, 15,1-15,7 km/h, ~90 % VMA), FC moy. 171-176, max 180-183 (cible 162-170 dépassée). Récup 3' trot à FC 154-158. Puis 14 min facile, une côte courte (max 175) et la remontée +75 m (FC 163). FC max 183 vue à la ceinture, au-dessus des 181 du labo.",
+   "t": 1798193737863
   }
  },
  "moves": {
